@@ -1,0 +1,57 @@
+name: Daily discovery (zero inference)
+
+# Scans public catalogues for new / removed / changed models.
+# Performs NO model inference and touches NO API keys, so it can never consume
+# a free quota. Runs on a public repository, where GitHub Actions is free and
+# unmetered.
+
+on:
+  schedule:
+    - cron: "17 6 * * *"      # 06:17 UTC daily
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hub-daily
+  cancel-in-progress: false
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # No dependencies: the whole project is Python standard library only.
+      - name: Environment
+        run: python -V && python -c "import sqlite3; print('sqlite', sqlite3.sqlite_version)"
+
+      - name: Restore the index from the committed JSON export
+        run: python -m sleuth import
+
+      - name: Scan sources
+        run: python -m sleuth discover
+
+      - name: Data-quality checks
+        run: python -m sleuth validate
+
+      - name: Export dataset
+        run: python -m sleuth export
+
+      - name: Commit changes
+        run: |
+          git config user.name  "stealth-hub-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data/export docs
+          if git diff --cached --quiet; then
+            echo "No changes today."
+          else
+            git commit -m "chore(data): daily discovery $(date -u +%Y-%m-%d)"
+            git push
+          fi

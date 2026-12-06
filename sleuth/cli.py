@@ -1,6 +1,6 @@
 """Command-line interface.
 
-    python3 -m sleuth <command> [...]
+    python -m sleuth <command> [...]
 
 Everything is designed to be copy-pasteable from a phone terminal.
 """
@@ -178,10 +178,48 @@ def _bench_next(conn, args) -> int:
         try:
             plan = runner.build_plan(conn, model_id=t["model_id"], suite_id=args.level,
                                      limit=args.limit_prompts,
-                                     max_requires if False else None)
+                                     max_requests=args.max_requests, max_tokens=args.max_tokens)
+            plans.append(plan)
         except (freeguard.FreeOnlyViolation, freeguard.BudgetExceeded,
                 runner.ProviderError) as exc:
             _p(f"  skip {t['model_id']}: {exc}")
+
+    if not plans:
+        _p("No runnable plan: every candidate was rejected by a FREE_ONLY gate.")
+        return 0
+
+    for plan in plans:
+        _p(runner.render_plan(plan))
+        _p("")
+
+    keyless = [p for p in plans if not freeguard.key_for(p.provider)]
+    if not args.authorize:
+        _p("NOT RUN. Nothing was sent.")
+        _p("To authorize this batch (spending $0, using free quota only), re-run with:")
+        _p(f"  python -m sleuth bench next --level {args.level} --limit {args.limit} "
+           f"--max-requests {args.max_requests} --max-tokens {args.max_tokens} --authorize")
+        if keyless:
+            _p("")
+            _p("Missing API keys (a model with no key is recorded as 'no_key', nothing is sent):")
+            for prov in dict.fromkeys(p.provider for p in keyless):
+                _p(f"  {prov}: ${providers.key_env(prov)}")
+        return 0
+
+    _p("Authorization accepted. Sending requests to verified-free deployments only.")
+    _p("")
+    total_req = 0
+    for plan in plans:
+        _p(f"--- {plan.model_id} via {plan.provider}")
+        res = runner.execute(conn, plan, confirm=plan.fingerprint(), authorized_by="bench-next",
+                             limit=args.limit_prompts, progress=_p)
+        total_req += res.get("requests_used") or 0
+        _p(f"    -> {res['status']}  requests={res.get('requests_used')} "
+           f"tokens={res.get('tokens_used')}")
+        if res["status"] == "no_key":
+            _p(f"    (no key for {plan.provider}; set ${providers.key_env(plan.provider)})")
+        _p("")
+    report.build_site(conn)
+    _p(f"Total requests this batch: {total_req}. Dashboard rebuilt.")
     return 0
 
 
@@ -222,7 +260,7 @@ def cmd_weights(conn, args) -> int:
     if not args.assign:
         cur = db.get_setting(conn, "weights", config.DEFAULT_WEIGHTS)
         _p(json.dumps(cur, indent=2))
-        _p("\nSet with: python3 -m sleuth weights agentic=0.4 reasoning=0.2 coding=0.2 "
+        _p("\nSet with: python -m sleuth weights agentic=0.4 reasoning=0.2 coding=0.2 "
            "instruction_following=0.1 math=0.05 context_retrieval=0.05")
         return 0
     cur = dict(db.get_setting(conn, "weights", config.DEFAULT_WEIGHTS))

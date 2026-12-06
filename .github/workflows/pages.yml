@@ -1,13 +1,21 @@
 name: Publish dashboard
 
 # Serves the generated static dashboard (docs/) on GitHub Pages.
-# Pages is free for public repositories. One-time setup: repository Settings ->
-# Pages -> Source: "GitHub Actions".
+#
+# Why a schedule: the daily/weekly jobs commit with GITHUB_TOKEN, and GitHub
+# deliberately does not start new workflow runs from those pushes. Relying on
+# `push: paths: docs/**` alone would therefore freeze the published site at the
+# last manual dispatch. A cron shortly after the daily discovery run keeps the
+# live dashboard current without any human action.
+#
+# One-time setup: repository Settings -> Pages -> Source: "GitHub Actions".
 
 on:
   push:
     branches: [main]
     paths: ["docs/**"]
+  schedule:
+    - cron: "10 7 * * *"     # 07:10 UTC, ~50 min after daily discovery
   workflow_dispatch:
 
 permissions:
@@ -32,13 +40,10 @@ jobs:
           # Try to turn Pages on automatically (needs admin on the repo).
           # If account policy blocks it, enable it once in Settings -> Pages.
           enablement: true
-      - name: Ensure the dashboard exists
+      - name: Ensure the dashboard reflects the committed dataset
         run: |
-          if [ ! -f docs/index.html ]; then
-            echo "docs/index.html missing; generating from the committed export"
-            python3 -m sleuth import || true
-            python3 -m sleuth site || true
-          fi
+          python3 -m sleuth import
+          python3 -m sleuth site
       - uses: actions/upload-pages-artifact@v3
         with:
           path: docs

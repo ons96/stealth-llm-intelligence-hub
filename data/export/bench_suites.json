@@ -1,0 +1,29 @@
+[
+ {
+  "created_at": "2026-12-06T23:08:30Z",
+  "description": "Quick screening (8 prompts)",
+  "id": "l1",
+  "level": 1,
+  "n_prompts": 8,
+  "sha": "583e5049b265f6b0fcb162368dfac1d5",
+  "version": "1.0.0"
+ },
+ {
+  "created_at": "2026-12-06T23:08:30Z",
+  "description": "Competitive evaluation (17 prompts)",
+  "id": "l2",
+  "level": 2,
+  "n_prompts": 17,
+  "sha": "f159bb27c4bc46a7914e763ead1014ad",
+  "version": "1.0.0"
+ },
+ {
+  "created_at": "2026-12-06T23:08:30Z",
+  "description": "Agentic repository tasks (3 tasks)",
+  "id": "l3",
+  "level": 3,
+  "n_prompts": 3,
+  "sha": "14ec221b93803d1f5efd9774be7e4e1a",
+  "version": "1.0.0"
+ }
+]

@@ -1,0 +1,39 @@
+{
+ "format": "stealth-llm-intelligence-hub/export",
+ "version": 1,
+ "hub_version": "1.0.0",
+ "exported_at": "2026-12-06T23:08:36Z",
+ "counts": {
+  "sources": 17,
+  "models": 425,
+  "aliases": 1485,
+  "deployments": 605,
+  "evidence": 139,
+  "model_history": 282,
+  "queue": 425,
+  "quota_ledger": 0,
+  "bench_suites": 3,
+  "bench_runs": 0,
+  "bench_results": 0,
+  "fingerprints": 0,
+  "frontier": 0,
+  "settings": 0
+ },
+ "free_only": true,
+ "tables": [
+  "sources",
+  "models",
+  "aliases",
+  "deployments",
+  "evidence",
+  "model_history",
+  "queue",
+  "quota_ledger",
+  "bench_suites",
+  "bench_runs",
+  "bench_results",
+  "fingerprints",
+  "frontier",
+  "settings"
+ ]
+}

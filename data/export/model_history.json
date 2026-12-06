@@ -1,0 +1,2540 @@
+[
+ {
+  "changed_at": "2026-12-06T23:08:31Z",
+  "field": "deployment.openrouter.availability",
+  "id": 1,
+  "model_id": "particle-ai-particle-1",
+  "new_value": "available",
+  "old_value": "removed",
+  "source_id": "llmroster_feed"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:31Z",
+  "field": "deployment.openrouter.availability",
+  "id": 2,
+  "model_id": "none",
+  "new_value": "available",
+  "old_value": "removed",
+  "source_id": "llmroster_feed"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.opencode_zen.free",
+  "id": 3,
+  "model_id": "stealth-iceman",
+  "new_value": "1",
+  "old_value": null,
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.opencode_zen.context_limit",
+  "id": 4,
+  "model_id": "stealth-iceman",
+  "new_value": "262144",
+  "old_value": null,
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.opencode_zen.output_limit",
+  "id": 5,
+  "model_id": "stealth-iceman",
+  "new_value": "131072",
+  "old_value": null,
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.opencode_zen.price_in_per_mtok",
+  "id": 6,
+  "model_id": "stealth-iceman",
+  "new_value": "0.0",
+  "old_value": null,
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.opencode_zen.price_out_per_mtok",
+  "id": 7,
+  "model_id": "stealth-iceman",
+  "new_value": "0.0",
+  "old_value": null,
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.context_limit",
+  "id": 8,
+  "model_id": "stealth-tinsel-alpha",
+  "new_value": "1048576",
+  "old_value": "1048000",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.output_limit",
+  "id": 9,
+  "model_id": "stealth-tinsel-alpha",
+  "new_value": "943718",
+  "old_value": null,
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.free",
+  "id": 10,
+  "model_id": "tencent-hy4-flash",
+  "new_value": "0",
+  "old_value": null,
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.context_limit",
+  "id": 11,
+  "model_id": "tencent-hy4-flash",
+  "new_value": "1048576",
+  "old_value": null,
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.output_limit",
+  "id": 12,
+  "model_id": "tencent-hy4-flash",
+  "new_value": "65536",
+  "old_value": null,
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.price_in_per_mtok",
+  "id": 13,
+  "model_id": "tencent-hy4-flash",
+  "new_value": "0.07",
+  "old_value": null,
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.price_out_per_mtok",
+  "id": 14,
+  "model_id": "tencent-hy4-flash",
+  "new_value": "0.281",
+  "old_value": null,
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.free",
+  "id": 15,
+  "model_id": "qwen-qwen4-max",
+  "new_value": "0",
+  "old_value": null,
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.context_limit",
+  "id": 16,
+  "model_id": "qwen-qwen4-max",
+  "new_value": "1000000",
+  "old_value": null,
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.output_limit",
+  "id": 17,
+  "model_id": "qwen-qwen4-max",
+  "new_value": "131072",
+  "old_value": null,
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.price_in_per_mtok",
+  "id": 18,
+  "model_id": "qwen-qwen4-max",
+  "new_value": "1.425",
+  "old_value": null,
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.price_out_per_mtok",
+  "id": 19,
+  "model_id": "qwen-qwen4-max",
+  "new_value": "4.275",
+  "old_value": null,
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.free",
+  "id": 20,
+  "model_id": "thinkingmachines-inkling-2-small",
+  "new_value": "0",
+  "old_value": null,
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.context_limit",
+  "id": 21,
+  "model_id": "thinkingmachines-inkling-2-small",
+  "new_value": "1048576",
+  "old_value": null,
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.output_limit",
+  "id": 22,
+  "model_id": "thinkingmachines-inkling-2-small",
+  "new_value": "943718",
+  "old_value": null,
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.price_in_per_mtok",
+  "id": 23,
+  "model_id": "thinkingmachines-inkling-2-small",
+  "new_value": "0.15",
+  "old_value": null,
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.price_out_per_mtok",
+  "id": 24,
+  "model_id": "thinkingmachines-inkling-2-small",
+  "new_value": "0.5",
+  "old_value": null,
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.free",
+  "id": 25,
+  "model_id": "liquid-lfm-3-1-7b",
+  "new_value": "0",
+  "old_value": "1",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.context_limit",
+  "id": 26,
+  "model_id": "liquid-lfm-3-1-7b",
+  "new_value": "262144",
+  "old_value": "262000",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.output_limit",
+  "id": 27,
+  "model_id": "liquid-lfm-3-1-7b",
+  "new_value": "8192",
+  "old_value": null,
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.price_in_per_mtok",
+  "id": 28,
+  "model_id": "liquid-lfm-3-1-7b",
+  "new_value": "0.08",
+  "old_value": "0.0",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.price_out_per_mtok",
+  "id": 29,
+  "model_id": "liquid-lfm-3-1-7b",
+  "new_value": "0.2",
+  "old_value": "0.0",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.free",
+  "id": 30,
+  "model_id": "particle-ai-particle-1",
+  "new_value": "0",
+  "old_value": "1",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.context_limit",
+  "id": 31,
+  "model_id": "particle-ai-particle-1",
+  "new_value": "1048576",
+  "old_value": "1048000",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.output_limit",
+  "id": 32,
+  "model_id": "particle-ai-particle-1",
+  "new_value": "943718",
+  "old_value": null,
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.price_in_per_mtok",
+  "id": 33,
+  "model_id": "particle-ai-particle-1",
+  "new_value": "0.07",
+  "old_value": "0.0",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.price_out_per_mtok",
+  "id": 34,
+  "model_id": "particle-ai-particle-1",
+  "new_value": "0.5",
+  "old_value": "0.0",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.free",
+  "id": 35,
+  "model_id": "nvidia-nemotron-3-5-super-vl",
+  "new_value": "0",
+  "old_value": "1",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.context_limit",
+  "id": 36,
+  "model_id": "nvidia-nemotron-3-5-super-vl",
+  "new_value": "1048576",
+  "old_value": "1000000",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.output_limit",
+  "id": 37,
+  "model_id": "nvidia-nemotron-3-5-super-vl",
+  "new_value": "943718",
+  "old_value": null,
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.price_in_per_mtok",
+  "id": 38,
+  "model_id": "nvidia-nemotron-3-5-super-vl",
+  "new_value": "0.15",
+  "old_value": "0.0",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.price_out_per_mtok",
+  "id": 39,
+  "model_id": "nvidia-nemotron-3-5-super-vl",
+  "new_value": "0.47",
+  "old_value": "0.0",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.free",
+  "id": 40,
+  "model_id": "nvidia-nemotron-3-5-lightning",
+  "new_value": "0",
+  "old_value": "1",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.context_limit",
+  "id": 41,
+  "model_id": "nvidia-nemotron-3-5-lightning",
+  "new_value": "262144",
+  "old_value": "1000000",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.output_limit",
+  "id": 42,
+  "model_id": "nvidia-nemotron-3-5-lightning",
+  "new_value": "32768",
+  "old_value": null,
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.price_in_per_mtok",
+  "id": 43,
+  "model_id": "nvidia-nemotron-3-5-lightning",
+  "new_value": "0.06",
+  "old_value": "0.0",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.price_out_per_mtok",
+  "id": 44,
+  "model_id": "nvidia-nemotron-3-5-lightning",
+  "new_value": "0.16",
+  "old_value": "0.0",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.free",
+  "id": 45,
+  "model_id": "nvidia-nemotron-3-ultra-550b-a55b",
+  "new_value": "0",
+  "old_value": "1",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.context_limit",
+  "id": 46,
+  "model_id": "nvidia-nemotron-3-ultra-550b-a55b",
+  "new_value": "262144",
+  "old_value": "1000000",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.output_limit",
+  "id": 47,
+  "model_id": "nvidia-nemotron-3-ultra-550b-a55b",
+  "new_value": "235929",
+  "old_value": null,
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.price_in_per_mtok",
+  "id": 48,
+  "model_id": "nvidia-nemotron-3-ultra-550b-a55b",
+  "new_value": "0.5",
+  "old_value": "0.0",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.price_out_per_mtok",
+  "id": 49,
+  "model_id": "nvidia-nemotron-3-ultra-550b-a55b",
+  "new_value": "2.15",
+  "old_value": "0.0",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.free",
+  "id": 50,
+  "model_id": "google-gemma-4-26b-a4b-it",
+  "new_value": "0",
+  "old_value": "1",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.context_limit",
+  "id": 51,
+  "model_id": "google-gemma-4-26b-a4b-it",
+  "new_value": "262144",
+  "old_value": "262000",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.output_limit",
+  "id": 52,
+  "model_id": "google-gemma-4-26b-a4b-it",
+  "new_value": "235929",
+  "old_value": null,
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.price_in_per_mtok",
+  "id": 53,
+  "model_id": "google-gemma-4-26b-a4b-it",
+  "new_value": "0.0675",
+  "old_value": "0.0",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.price_out_per_mtok",
+  "id": 54,
+  "model_id": "google-gemma-4-26b-a4b-it",
+  "new_value": "0.225",
+  "old_value": "0.0",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.free",
+  "id": 55,
+  "model_id": "google-gemma-4-31b-it",
+  "new_value": "0",
+  "old_value": "1",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.context_limit",
+  "id": 56,
+  "model_id": "google-gemma-4-31b-it",
+  "new_value": "262144",
+  "old_value": "262000",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.output_limit",
+  "id": 57,
+  "model_id": "google-gemma-4-31b-it",
+  "new_value": "16384",
+  "old_value": null,
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.price_in_per_mtok",
+  "id": 58,
+  "model_id": "google-gemma-4-31b-it",
+  "new_value": "0.2",
+  "old_value": "0.0",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.price_out_per_mtok",
+  "id": 59,
+  "model_id": "google-gemma-4-31b-it",
+  "new_value": "0.4",
+  "old_value": "0.0",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.context_limit",
+  "id": 60,
+  "model_id": "google-gemma-4-31b-it",
+  "new_value": "262144",
+  "old_value": null,
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.output_limit",
+  "id": 61,
+  "model_id": "google-gemma-4-31b-it",
+  "new_value": "32768",
+  "old_value": null,
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.price_in_per_mtok",
+  "id": 62,
+  "model_id": "google-gemma-4-31b-it",
+  "new_value": "0.0",
+  "old_value": null,
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:32Z",
+  "field": "deployment.openrouter.price_out_per_mtok",
+  "id": 63,
+  "model_id": "google-gemma-4-31b-it",
+  "new_value": "0.0",
+  "old_value": null,
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 64,
+  "model_id": "alibaba-qwen3-5-plus",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 65,
+  "model_id": "alibaba-qwen3-5-plus",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 66,
+  "model_id": "alibaba-qwen3-6-plus",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 67,
+  "model_id": "alibaba-qwen3-6-plus",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 68,
+  "model_id": "alibaba-qwen3-8-flash",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 69,
+  "model_id": "alibaba-qwen3-8-flash",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 70,
+  "model_id": "alibaba-qwen3-8-max",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 71,
+  "model_id": "alibaba-qwen3-8-max",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 72,
+  "model_id": "alibaba-qwen3-embedding-8b",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 73,
+  "model_id": "alibaba-qwen3-embedding-8b",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 74,
+  "model_id": "anthropic-claude-fable-5",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 75,
+  "model_id": "anthropic-claude-fable-5",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 76,
+  "model_id": "anthropic-claude-fable-5-1",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 77,
+  "model_id": "anthropic-claude-fable-5-1",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 78,
+  "model_id": "anthropic-claude-fable-5-2",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 79,
+  "model_id": "anthropic-claude-fable-5-2",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 80,
+  "model_id": "anthropic-claude-haiku-4-5",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 81,
+  "model_id": "anthropic-claude-haiku-4-5",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 82,
+  "model_id": "anthropic-claude-haiku-5-5",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 83,
+  "model_id": "anthropic-claude-haiku-5-5",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 84,
+  "model_id": "anthropic-claude-opus-4-5",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 85,
+  "model_id": "anthropic-claude-opus-4-5",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 86,
+  "model_id": "anthropic-claude-opus-4-6",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 87,
+  "model_id": "anthropic-claude-opus-4-6",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 88,
+  "model_id": "anthropic-claude-opus-4-7",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 89,
+  "model_id": "anthropic-claude-opus-4-7",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 90,
+  "model_id": "anthropic-claude-opus-4-8",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 91,
+  "model_id": "anthropic-claude-opus-4-8",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 92,
+  "model_id": "anthropic-claude-opus-5",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 93,
+  "model_id": "anthropic-claude-opus-5",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 94,
+  "model_id": "anthropic-claude-opus-5-5",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 95,
+  "model_id": "anthropic-claude-opus-5-5",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 96,
+  "model_id": "anthropic-claude-sonnet-4-5",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 97,
+  "model_id": "anthropic-claude-sonnet-4-5",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 98,
+  "model_id": "anthropic-claude-sonnet-4-6",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 99,
+  "model_id": "anthropic-claude-sonnet-4-6",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 100,
+  "model_id": "anthropic-claude-sonnet-5",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 101,
+  "model_id": "anthropic-claude-sonnet-5",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 102,
+  "model_id": "anthropic-claude-sonnet-5-5",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 103,
+  "model_id": "anthropic-claude-sonnet-5-5",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 104,
+  "model_id": "baai-bge-m3",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 105,
+  "model_id": "baai-bge-m3",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 106,
+  "model_id": "cohere-embed-v5-0-fast",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 107,
+  "model_id": "cohere-embed-v5-0-fast",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 108,
+  "model_id": "cohere-embed-v5-0-pro",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 109,
+  "model_id": "cohere-embed-v5-0-pro",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 110,
+  "model_id": "deepseek-deepseek-v4-1-flash-1017",
+  "new_value": "0.99",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 111,
+  "model_id": "deepseek-deepseek-v4-1-flash-1017",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 112,
+  "model_id": "deepseek-deepseek-v4-pro",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 113,
+  "model_id": "deepseek-deepseek-v4-pro",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 114,
+  "model_id": "google-gemini-3-5-flash",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 115,
+  "model_id": "google-gemini-3-5-flash",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 116,
+  "model_id": "google-gemini-3-5-flash-lite",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 117,
+  "model_id": "google-gemini-3-5-flash-lite",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 118,
+  "model_id": "google-gemini-3-6-flash",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 119,
+  "model_id": "google-gemini-3-6-flash",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 120,
+  "model_id": "google-gemini-3-7-flash",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 121,
+  "model_id": "google-gemini-3-7-flash",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 122,
+  "model_id": "google-gemini-3-8-flash",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 123,
+  "model_id": "google-gemini-3-8-flash",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 124,
+  "model_id": "google-gemini-4-argon",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 125,
+  "model_id": "google-gemini-4-argon",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 126,
+  "model_id": "google-gemini-4-carbon",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 127,
+  "model_id": "google-gemini-4-carbon",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 128,
+  "model_id": "google-gemini-4-hydrogen",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 129,
+  "model_id": "google-gemini-4-hydrogen",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 130,
+  "model_id": "google-gemini-4-neon",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 131,
+  "model_id": "google-gemini-4-neon",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 132,
+  "model_id": "google-gemini-decision-1",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 133,
+  "model_id": "google-gemini-decision-1",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 134,
+  "model_id": "google-gemini-embedding-001",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 135,
+  "model_id": "google-gemini-embedding-001",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 136,
+  "model_id": "google-gemini-embedding-2",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 137,
+  "model_id": "google-gemini-embedding-2",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 138,
+  "model_id": "google-gemini-nano-banana-2-1",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 139,
+  "model_id": "google-gemini-nano-banana-2-1",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 140,
+  "model_id": "google-gemini-omni-1-2-flash",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 141,
+  "model_id": "google-gemini-omni-1-2-flash",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 142,
+  "model_id": "meta-muse-ember-1-0",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 143,
+  "model_id": "meta-muse-ember-1-0",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 144,
+  "model_id": "meta-muse-spark-1-2",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 145,
+  "model_id": "meta-muse-spark-1-2",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 146,
+  "model_id": "meta-muse-spark-1-3",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 147,
+  "model_id": "meta-muse-spark-1-3",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 148,
+  "model_id": "meta-muse-wonder-1-0",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 149,
+  "model_id": "meta-muse-wonder-1-0",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 150,
+  "model_id": "minimax-minimax-m2-5",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 151,
+  "model_id": "minimax-minimax-m2-5",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 152,
+  "model_id": "minimax-minimax-m2-7",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 153,
+  "model_id": "minimax-minimax-m2-7",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 154,
+  "model_id": "minimax-minimax-m3",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 155,
+  "model_id": "minimax-minimax-m3",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 156,
+  "model_id": "mistral-codestral-embed-2505",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 157,
+  "model_id": "mistral-codestral-embed-2505",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 158,
+  "model_id": "mistral-mistral-embed",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 159,
+  "model_id": "mistral-mistral-embed",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 160,
+  "model_id": "mistral-mistral-large-4",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 161,
+  "model_id": "mistral-mistral-large-4",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 162,
+  "model_id": "moonshotai-kimi-k3",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 163,
+  "model_id": "moonshotai-kimi-k3",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 164,
+  "model_id": "moonshotai-kimi-k3-1-pro",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 165,
+  "model_id": "moonshotai-kimi-k3-1-pro",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 166,
+  "model_id": "nvidia-nemotron-3-5-lightning",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 167,
+  "model_id": "nvidia-nemotron-3-5-lightning",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 168,
+  "model_id": "nvidia-nemotron-3-5-super-vl",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 169,
+  "model_id": "nvidia-nemotron-3-5-super-vl",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 170,
+  "model_id": "openai-gpt-5",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 171,
+  "model_id": "openai-gpt-5",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 172,
+  "model_id": "openai-gpt-5-1",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 173,
+  "model_id": "openai-gpt-5-1",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 174,
+  "model_id": "openai-gpt-5-1-codex",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 175,
+  "model_id": "openai-gpt-5-1-codex",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 176,
+  "model_id": "openai-gpt-5-1-codex-max",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 177,
+  "model_id": "openai-gpt-5-1-codex-max",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 178,
+  "model_id": "openai-gpt-5-1-codex-mini",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 179,
+  "model_id": "openai-gpt-5-1-codex-mini",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 180,
+  "model_id": "openai-gpt-5-2",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 181,
+  "model_id": "openai-gpt-5-2",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 182,
+  "model_id": "openai-gpt-5-2-codex",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 183,
+  "model_id": "openai-gpt-5-2-codex",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 184,
+  "model_id": "openai-gpt-5-3-codex",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 185,
+  "model_id": "openai-gpt-5-3-codex",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 186,
+  "model_id": "openai-gpt-5-3-codex-spark",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 187,
+  "model_id": "openai-gpt-5-3-codex-spark",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 188,
+  "model_id": "openai-gpt-5-4",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 189,
+  "model_id": "openai-gpt-5-4",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 190,
+  "model_id": "openai-gpt-5-4-mini",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 191,
+  "model_id": "openai-gpt-5-4-mini",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 192,
+  "model_id": "openai-gpt-5-4-nano",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 193,
+  "model_id": "openai-gpt-5-4-nano",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 194,
+  "model_id": "openai-gpt-5-4-pro",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 195,
+  "model_id": "openai-gpt-5-4-pro",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 196,
+  "model_id": "openai-gpt-5-5",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 197,
+  "model_id": "openai-gpt-5-5",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 198,
+  "model_id": "openai-gpt-5-5-pro",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 199,
+  "model_id": "openai-gpt-5-5-pro",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 200,
+  "model_id": "openai-gpt-5-6-luna",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 201,
+  "model_id": "openai-gpt-5-6-luna",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 202,
+  "model_id": "openai-gpt-5-6-sol",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 203,
+  "model_id": "openai-gpt-5-6-sol",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 204,
+  "model_id": "openai-gpt-5-6-terra",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 205,
+  "model_id": "openai-gpt-5-6-terra",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 206,
+  "model_id": "openai-gpt-5-codex",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 207,
+  "model_id": "openai-gpt-5-codex",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 208,
+  "model_id": "openai-gpt-5-nano",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 209,
+  "model_id": "openai-gpt-5-nano",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 210,
+  "model_id": "openai-gpt-6-1-sol",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 211,
+  "model_id": "openai-gpt-6-1-sol",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 212,
+  "model_id": "openai-gpt-6-2-astra",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 213,
+  "model_id": "openai-gpt-6-2-astra",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 214,
+  "model_id": "openai-gpt-6-2-sol",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 215,
+  "model_id": "openai-gpt-6-2-sol",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 216,
+  "model_id": "openai-gpt-6-astra",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 217,
+  "model_id": "openai-gpt-6-astra",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 218,
+  "model_id": "openai-gpt-6-luna",
+  "new_value": "0.99",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 219,
+  "model_id": "openai-gpt-6-luna",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 220,
+  "model_id": "openai-gpt-6-sol",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 221,
+  "model_id": "openai-gpt-6-sol",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 222,
+  "model_id": "openai-gpt-image-2-5-sunburst",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 223,
+  "model_id": "openai-gpt-image-2-5-sunburst",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 224,
+  "model_id": "openai-gpt-live-1",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 225,
+  "model_id": "openai-gpt-live-1",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 226,
+  "model_id": "openai-gpt-live-1-1",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 227,
+  "model_id": "openai-gpt-live-1-1",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 228,
+  "model_id": "openai-gpt-transcribe",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 229,
+  "model_id": "openai-gpt-transcribe",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 230,
+  "model_id": "openai-text-embedding-3-large",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 231,
+  "model_id": "openai-text-embedding-3-large",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 232,
+  "model_id": "openai-text-embedding-3-small",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 233,
+  "model_id": "openai-text-embedding-3-small",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 234,
+  "model_id": "recursive-flint",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 235,
+  "model_id": "recursive-flint",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 236,
+  "model_id": "sst-opencode-v2-4-3",
+  "new_value": "0.1",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 237,
+  "model_id": "sst-opencode-v2-4-4",
+  "new_value": "0.1",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 238,
+  "model_id": "sst-opencode-v2-4-5",
+  "new_value": "0.1",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 239,
+  "model_id": "stealth-cat-jam",
+  "new_value": "0.55",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 240,
+  "model_id": "stealth-cat-jam",
+  "new_value": "PROBABLE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 241,
+  "model_id": "stealth-crouton-alpha",
+  "new_value": "0.55",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 242,
+  "model_id": "stealth-crouton-alpha",
+  "new_value": "PROBABLE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 243,
+  "model_id": "stealth-fledge-alpha",
+  "new_value": "0.55",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 244,
+  "model_id": "stealth-fledge-alpha",
+  "new_value": "PROBABLE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 245,
+  "model_id": "stealth-iceman",
+  "new_value": "0.1",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 246,
+  "model_id": "stealth-iceman-contributor",
+  "new_value": "0.1",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 247,
+  "model_id": "stealth-ll-alpha",
+  "new_value": "0.55",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 248,
+  "model_id": "stealth-ll-alpha",
+  "new_value": "PROBABLE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 249,
+  "model_id": "stealth-ox-alpha",
+  "new_value": "0.955",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 250,
+  "model_id": "stealth-ox-alpha",
+  "new_value": "CONFIRMED",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 251,
+  "model_id": "subquadratic-subq-savant-1-4",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 252,
+  "model_id": "subquadratic-subq-savant-1-4",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 253,
+  "model_id": "tencent-hy4-flash",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 254,
+  "model_id": "tencent-hy4-flash",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 255,
+  "model_id": "typesafe-jev-1-13-0",
+  "new_value": "0.99",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 256,
+  "model_id": "typesafe-jev-1-13-0",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 257,
+  "model_id": "typesafe-jev-1-14-0",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 258,
+  "model_id": "typesafe-jev-1-14-0",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 259,
+  "model_id": "voyageai-voyage-4",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 260,
+  "model_id": "voyageai-voyage-4",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 261,
+  "model_id": "voyageai-voyage-code-4",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 262,
+  "model_id": "voyageai-voyage-code-4",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 263,
+  "model_id": "xai-grok-4-5",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 264,
+  "model_id": "xai-grok-4-5",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 265,
+  "model_id": "xai-grok-4-6",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 266,
+  "model_id": "xai-grok-4-6",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 267,
+  "model_id": "xai-grok-4-7",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 268,
+  "model_id": "xai-grok-4-7",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 269,
+  "model_id": "xai-grok-build-0-1",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 270,
+  "model_id": "xai-grok-build-0-1",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 271,
+  "model_id": "xai-grok-imagine-image-2-0",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 272,
+  "model_id": "xai-grok-imagine-image-2-0",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 273,
+  "model_id": "xai-grok-imagine-video-1-5",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 274,
+  "model_id": "xai-grok-imagine-video-1-5",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 275,
+  "model_id": "xai-grok-imagine-video-1-5-lite",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 276,
+  "model_id": "xai-grok-imagine-video-1-5-lite",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 277,
+  "model_id": "xai-grok-voice-transcribe-2-0",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 278,
+  "model_id": "xai-grok-voice-transcribe-2-0",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 279,
+  "model_id": "xiaomi-mimo-v2-6-flash",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 280,
+  "model_id": "xiaomi-mimo-v2-6-flash",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_score",
+  "id": 281,
+  "model_id": "zhipuai-glm-5-3",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-06T23:08:36Z",
+  "field": "identity_confidence",
+  "id": 282,
+  "model_id": "zhipuai-glm-5-3",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ }
+]

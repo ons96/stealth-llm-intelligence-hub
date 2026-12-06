@@ -1,0 +1,3402 @@
+[
+ {
+  "attempts": 0,
+  "model_id": "stealth-iceman",
+  "priority": 101.0,
+  "reasons": "[\"coding_capable\", \"free_api_available\", \"newly_discovered\", \"no_benchmark\", \"stealth_model\", \"unidentified_identity\"]",
+  "status": "NEEDS_IDENTITY_RESEARCH",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "stealth-iceman-contributor",
+  "priority": 48.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"stealth_model\", \"unidentified_identity\"]",
+  "status": "NEEDS_IDENTITY_RESEARCH",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "stealth-crouton-alpha",
+  "priority": 36.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"stealth_model\"]",
+  "status": "NEEDS_IDENTITY_RESEARCH",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "stealth-fledge-alpha",
+  "priority": 36.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"stealth_model\"]",
+  "status": "NEEDS_IDENTITY_RESEARCH",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "stealth-ll-alpha",
+  "priority": 36.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"stealth_model\"]",
+  "status": "NEEDS_IDENTITY_RESEARCH",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "stealth-cat-jam",
+  "priority": 36.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"stealth_model\"]",
+  "status": "NEEDS_IDENTITY_RESEARCH",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "stealth-ox-alpha",
+  "priority": 36.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"stealth_model\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "google-gemma-4-31b-it",
+  "priority": 59.0,
+  "reasons": "[\"coding_capable\", \"free_api_available\", \"newly_discovered\", \"no_benchmark\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "nvidia-nemotron-3-nano-omni-30b-a3b-reasoning",
+  "priority": 59.0,
+  "reasons": "[\"coding_capable\", \"free_api_available\", \"newly_discovered\", \"no_benchmark\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "nvidia-nemotron-3-ultra-550b-a55b",
+  "priority": 59.0,
+  "reasons": "[\"coding_capable\", \"free_api_available\", \"newly_discovered\", \"no_benchmark\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "stealth-tinsel-alpha",
+  "priority": 89.0,
+  "reasons": "[\"coding_capable\", \"free_api_available\", \"newly_discovered\", \"no_benchmark\", \"stealth_model\"]",
+  "status": "NEEDS_IDENTITY_RESEARCH",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "baidu-ernie-5-5-flash-preview",
+  "priority": 59.0,
+  "reasons": "[\"coding_capable\", \"free_api_available\", \"newly_discovered\", \"no_benchmark\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "particle-ai-particle-1",
+  "priority": 59.0,
+  "reasons": "[\"coding_capable\", \"free_api_available\", \"newly_discovered\", \"no_benchmark\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "recursive-flint-v1-1",
+  "priority": 59.0,
+  "reasons": "[\"coding_capable\", \"free_api_available\", \"newly_discovered\", \"no_benchmark\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "scaledown-toolcall",
+  "priority": 59.0,
+  "reasons": "[\"coding_capable\", \"free_api_available\", \"newly_discovered\", \"no_benchmark\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "google-gemma-4-26b-a4b-it",
+  "priority": 59.0,
+  "reasons": "[\"coding_capable\", \"free_api_available\", \"newly_discovered\", \"no_benchmark\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "nvidia-nemotron-3-5-super-vl",
+  "priority": 59.0,
+  "reasons": "[\"coding_capable\", \"free_api_available\", \"newly_discovered\", \"no_benchmark\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "upstage-solar-mini-4-5",
+  "priority": 59.0,
+  "reasons": "[\"coding_capable\", \"free_api_available\", \"newly_discovered\", \"no_benchmark\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "nemotron-3-5-lightning",
+  "priority": 53.0,
+  "reasons": "[\"free_api_available\", \"newly_discovered\", \"no_benchmark\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "liquid-lfm-3-1-7b",
+  "priority": 59.0,
+  "reasons": "[\"coding_capable\", \"free_api_available\", \"newly_discovered\", \"no_benchmark\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "nvidia-nemotron-3-5-lightning",
+  "priority": 59.0,
+  "reasons": "[\"coding_capable\", \"free_api_available\", \"newly_discovered\", \"no_benchmark\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "recursive-flint-latest",
+  "priority": 89.0,
+  "reasons": "[\"coding_capable\", \"free_api_available\", \"newly_discovered\", \"no_benchmark\", \"stealth_model\"]",
+  "status": "NEEDS_IDENTITY_RESEARCH",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "recursive-flint-v1",
+  "priority": 6.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\"]",
+  "status": "UNAVAILABLE",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "none",
+  "priority": 6.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "dots-studio-dots-3-note-preview",
+  "priority": 6.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\"]",
+  "status": "UNAVAILABLE",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "qwen-qwen4-max",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "tencent-hy4-flash",
+  "priority": 59.0,
+  "reasons": "[\"coding_capable\", \"free_api_available\", \"newly_discovered\", \"no_benchmark\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "inclusionai-ling-3",
+  "priority": 6.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "baidu-ernie-5",
+  "priority": 6.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "thinkingmachines-inkling-2-small",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "liquid-lfm-3-1",
+  "priority": 6.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "meituan-longcat-2",
+  "priority": 6.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-oss-20b",
+  "priority": 53.0,
+  "reasons": "[\"free_api_available\", \"newly_discovered\", \"no_benchmark\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "cf-meta-llama-3-1-8b-instruct-fast",
+  "priority": 53.0,
+  "reasons": "[\"free_api_available\", \"newly_discovered\", \"no_benchmark\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "concurrency",
+  "priority": 53.0,
+  "reasons": "[\"free_api_available\", \"newly_discovered\", \"no_benchmark\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "12-2b",
+  "priority": 53.0,
+  "reasons": "[\"free_api_available\", \"newly_discovered\", \"no_benchmark\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "20-9b",
+  "priority": 53.0,
+  "reasons": "[\"free_api_available\", \"newly_discovered\", \"no_benchmark\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "70-6b",
+  "priority": 53.0,
+  "reasons": "[\"free_api_available\", \"newly_discovered\", \"no_benchmark\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "2026",
+  "priority": 53.0,
+  "reasons": "[\"free_api_available\", \"newly_discovered\", \"no_benchmark\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "big-pickle",
+  "priority": 89.0,
+  "reasons": "[\"coding_capable\", \"free_api_available\", \"newly_discovered\", \"no_benchmark\", \"stealth_model\"]",
+  "status": "NEEDS_IDENTITY_RESEARCH",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "xiaomi-mimo-v2-6-flash",
+  "priority": 59.0,
+  "reasons": "[\"coding_capable\", \"free_api_available\", \"newly_discovered\", \"no_benchmark\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "deepseek-deepseek-v4-1-flash-1017",
+  "priority": 59.0,
+  "reasons": "[\"coding_capable\", \"free_api_available\", \"newly_discovered\", \"no_benchmark\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "anthropic-claude-fable-5",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "typesafe-jev-1-13-0",
+  "priority": 53.0,
+  "reasons": "[\"free_api_available\", \"newly_discovered\", \"no_benchmark\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "anthropic-claude-fable-5-1",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "anthropic-claude-haiku-4-5",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "anthropic-claude-haiku-5-5",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "anthropic-claude-opus-4-5",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "anthropic-claude-opus-4-6",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "anthropic-claude-opus-4-7",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "anthropic-claude-opus-4-8",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "anthropic-claude-opus-5",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "anthropic-claude-opus-5-5",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "anthropic-claude-sonnet-4-5",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "anthropic-claude-sonnet-4-6",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "anthropic-claude-sonnet-5",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "anthropic-claude-sonnet-5-5",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "deepseek-deepseek-v4-pro",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "google-gemini-3-5-flash",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "google-gemini-3-5-flash-lite",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "google-gemini-3-6-flash",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "google-gemini-3-7-flash",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "google-gemini-3-8-flash",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "google-gemini-4-argon",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "zhipuai-glm-5-3",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-5",
+  "priority": -16.0,
+  "reasons": "[\"may_disappear_soon\", \"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-5-codex",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-5-nano",
+  "priority": -16.0,
+  "reasons": "[\"may_disappear_soon\", \"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-5-1",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-5-1-codex",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-5-1-codex-max",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-5-1-codex-mini",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-5-2",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-5-2-codex",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-5-3-codex",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-5-3-codex-spark",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-5-4",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-5-4-mini",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-5-4-nano",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-5-4-pro",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-5-5",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-5-5-pro",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-5-6-luna",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-5-6-sol",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-6-astra",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-6-sol",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-6-1-sol",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-6-luna",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-5-6-terra",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-image-2-5-sunburst",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "xai-grok-4-5",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "xai-grok-4-6",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "xai-grok-4-7",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "xai-grok-build-0-1",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "moonshotai-kimi-k3",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "minimax-minimax-m2-5",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "minimax-minimax-m2-7",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "minimax-minimax-m3",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "meta-muse-spark-1-2",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "meta-muse-spark-1-3",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "meta-muse-wonder-1-0",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "mistral-mistral-large-4",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "alibaba-qwen3-5-plus",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "alibaba-qwen3-6-plus",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "alibaba-qwen3-8-flash",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "alibaba-qwen3-8-max",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-live-1",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "recursive-flint",
+  "priority": 59.0,
+  "reasons": "[\"coding_capable\", \"free_api_available\", \"newly_discovered\", \"no_benchmark\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "meta-muse-ember-1-0",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "anthropic-claude-fable-5-2",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "google-gemini-4-carbon",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "google-gemini-decision-1",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "google-gemini-4-hydrogen",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "google-gemini-nano-banana-2-1",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "xai-grok-imagine-image-2-0",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-6-2-sol",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-6-2-astra",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "google-gemini-4-neon",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-text-embedding-3-small",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-text-embedding-3-large",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "google-gemini-embedding-001",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "google-gemini-embedding-2",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "mistral-codestral-embed-2505",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "mistral-mistral-embed",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "alibaba-qwen3-embedding-8b",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "baai-bge-m3",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "cohere-embed-v5-0-fast",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "cohere-embed-v5-0-pro",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "voyageai-voyage-4",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "voyageai-voyage-code-4",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "google-gemini-omni-1-2-flash",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-live-1-1",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "typesafe-jev-1-14-0",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "xai-grok-imagine-video-1-5",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "xai-grok-imagine-video-1-5-lite",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "moonshotai-kimi-k3-1-pro",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-transcribe",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "xai-grok-voice-transcribe-2-0",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "seaglass-alpha",
+  "priority": 89.0,
+  "reasons": "[\"coding_capable\", \"free_api_available\", \"newly_discovered\", \"no_benchmark\", \"stealth_model\"]",
+  "status": "NEEDS_IDENTITY_RESEARCH",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "subquadratic-subq-savant-1-4",
+  "priority": 59.0,
+  "reasons": "[\"coding_capable\", \"free_api_available\", \"newly_discovered\", \"no_benchmark\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "qwen-qwen4-35b-a3b-20261203",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "minimax-minimax-m4-20261203",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "z-ai-glm-5-4-20261202",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "amazon-ergo-1-0-20261201",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "google-gemini-hydrogen-latest",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "google-gemini-carbon-latest",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "google-gemini-neon-latest",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "moonshotai-kimi-pro-latest",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "stepfun-step-5-20261130",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "inclusionai-lingsante-3-1-air-vl-20261126",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "inclusionai-ling-3-2-air-20261125",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "upstage-solar-pro-4-contributor-20261125",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "xiaomi-mimo-v2-6-flash-mopd-20260927",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "thinkingmachines-inkling-2-mini-20261120",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "radixark-daisyrose-27b-20261120",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "mistralai-pixtral-large-2502",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-6-2-astra-pro-20261117",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-6-2-sol-pro-20261117",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "baidu-ernie-light-dt-1-0-intl-20261110",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "meta-muse-ember-20261109",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "anthropic-claude-mythos-5-2-20261109",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "kt-midm-k-3-0-pro",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "google-gemini-omni-1-1-flash-20260911",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "ricursiveai-ripple-65b-preview-20261104",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "tencent-hy4-20261104",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "motif-technologies-motif-3",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "z-ai-glm-5-3-flashx-legal-20261102",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-5-6-cyber-20260807",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "anthropic-claude-mythos-5-20260609",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "anthropic-claude-mythos-5-1-20260901",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-6-1-terra-pro-20261026",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-6-1-terra-20261026",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "minimax-minimax-m3-1-flash-20261019",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "elorian-glimpse-20261016",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "reflection-beam-1-0-501b-a23b-20261016",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "prism-ml-ternary-bonsai-2-9b-20261015",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "meta-muse-spark-open-20261015",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "unbiased-pareto-latest",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "liquid-lfm-2-5-24b-a2b-20261012",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "scaledown-summarize-20260928",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "scaledown-extract-20260928",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "meta-muse-wonder-20261012",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "inclusionai-ling-3-1-flash-20261002",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-6-1-sol-pro-20260929",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "perceptron-perceptron-mk1-5-20260925",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "fireworks-ember-1-20260923",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "z-ai-glm-5-3-prime-20260921",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "qwen-qwen3-8-max-prime-20260923",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "aion-labs-aion-3-5-mini-20260923",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "aion-labs-aion-3-5-20260923",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "cohere-command-a-plus-05-2026",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-6-luna-pro-20260922",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-6-sol-pro-20260922",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "xiaomi-mimo-v2-6-pro-ultraspeed-20260921",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "xiaomi-mimo-v2-6-pro-20260921",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "x-ai-grok-4-7-20260916",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "qwen-qwen3-8-omni-flash-20260918",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "prism-ml-ternary-bonsai-2-27b-20260918",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "z-ai-glm-5-3-flashx-20260918",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "deepseek-deepseek-pro-latest",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "deepseek-deepseek-flash-latest",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "inference-net-schematron-v2-turbo-20260902",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "inference-net-schematron-v2-small-20260902",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-astra-latest",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-sol-latest",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-terra-latest",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-luna-latest",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "sakana-fugu-ultra-v2-20260911",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "sakana-fugu-max-20260911",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "inclusionai-ling-3-0-flash-vl-20260910",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "deepseek-deepseek-v4-1-flash-20260910",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-6-astra-pro-20260903",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "qwen-qwen3-8-max-20260902",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "meta-muse-spark-1-3-contributor-20260902",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "ibm-granite-granite-4-2-8b-20260831",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "tencent-hy4-preview-20260827",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "z-ai-glm-flash-latest",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "qwen-qwen3-8-flash-20260826",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "z-ai-glm-5-3-flash-20260826",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "meta-muse-spark-1-2-contributor-20260805",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "deepseek-deepseek-v4-flash-vision-exp-20260821",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "tencent-hy-mt2-1-8b-20260521",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "tencent-hy-mt2-30b-a3b-20260521",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "z-ai-glm-latest",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "tencent-hy-mt2-7b-20260521",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "z-ai-glm-5-3-20260816",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "qwen-qwen3-8-27b-20260814",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "bytedance-seed-seed-2-1-turbo-20260810",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "qwen-qwen3-8-2-4t-a95b-20260812",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "deepseek-deepseek-v4-pro-20260813",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "x-ai-grok-4-6-20260810",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "sakana-namazu-20260811",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "upstage-solar-pro4-20260810",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "meta-muse-glimmer-30b-20260810",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "deepseek-deepseek-v4-flash-latest",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "deepseek-deepseek-v4-flash-20260731",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "thinkingmachines-inkling-small-20260730",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "qwen-qwen3-7-flash-20260727",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "inclusionai-ling-3-0-flash-20260723",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "thinkingmachines-inkling-20260715",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "meta-muse-spark-1-1-20260709",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-5-6-luna-pro-20260709",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-5-6-terra-pro-20260709",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-5-6-sol-pro-20260709",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "x-ai-grok-4-5-20260708",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "x-ai-grok-latest",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "aion-labs-aion-3-0-mini-20260707",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "aion-labs-aion-3-0-20260707",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "tencent-hy3-20260706",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "google-gemini-3-1-flash-lite-image-20260630",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "sakana-fugu-ultra-20260615",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "google-gemini-3-1-flash-image-20260528",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "google-gemini-3-pro-image-20260528",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "z-ai-glm-5-2-20260616",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "moonshotai-kimi-k2-7-code-20260612",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "anthropic-claude-fable-latest",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "qwen-qwen3-7-plus-20260602",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "stepfun-step-3-7-flash-20260528",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "qwen-qwen3-7-max-20260520",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "perceptron-perceptron-mk1-20260512",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "google-gemini-3-1-flash-lite-20260507",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-chat-latest-20260505",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "x-ai-grok-4-3-20260430",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "mistralai-mistral-medium-3-5-20260430",
+  "priority": -16.0,
+  "reasons": "[\"may_disappear_soon\", \"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "anthropic-claude-haiku-latest",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-mini-latest",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "google-gemini-pro-latest",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "moonshotai-kimi-latest",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "google-gemini-flash-latest",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "anthropic-claude-sonnet-latest",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "qwen-qwen3-5-plus-20260420",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "qwen-qwen3-6-flash",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "qwen-qwen3-6-35b-a3b-20260415",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "qwen-qwen3-6-27b-20260422",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "deepseek-deepseek-v4-flash-20260423",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-5-4-image-2-20260421",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "anthropic-claude-opus-latest",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "moonshotai-kimi-k2-6-20260420",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "z-ai-glm-5-1-20260406",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "qwen-qwen3-6-plus-04-02",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "z-ai-glm-5v-turbo-20260401",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "x-ai-grok-4-20-multi-agent-20260309",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "x-ai-grok-4-20-20260309",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "google-lyria-3-pro-preview-20260330",
+  "priority": 53.0,
+  "reasons": "[\"free_api_available\", \"newly_discovered\", \"no_benchmark\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "google-lyria-3-clip-preview-20260330",
+  "priority": 53.0,
+  "reasons": "[\"free_api_available\", \"newly_discovered\", \"no_benchmark\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "rekaai-reka-edge-2603",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "mistralai-mistral-small-2603",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "z-ai-glm-5-turbo-20260315",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "nvidia-nemotron-3-super-120b-a12b-20230311",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "bytedance-seed-seed-2-0-lite-20260309",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "qwen-qwen3-5-9b-20260310",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "google-gemini-3-1-flash-lite-preview-20260303",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "bytedance-seed-seed-2-0-mini-20260224",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "google-gemini-3-1-flash-image-preview-20260226",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "qwen-qwen3-5-35b-a3b-20260224",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "qwen-qwen3-5-27b-20260224",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "qwen-qwen3-5-122b-a10b-20260224",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "qwen-qwen3-5-flash-20260224",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "google-gemini-3-1-pro-preview-customtools-20260219",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "aion-labs-aion-2-0-20260223",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "google-gemini-3-1-pro-preview-20260219",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "qwen-qwen3-5-plus-20260216",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "qwen-qwen3-5-397b-a17b-20260216",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "z-ai-glm-5-20260211",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "qwen-qwen3-coder-next-2025-02-03",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "moonshotai-kimi-k2-5-0127",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "writer-palmyra-x5-20250428",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-audio",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-audio-mini",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "z-ai-glm-4-7-flash-20260119",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "z-ai-glm-4-7-20251222",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "google-gemini-3-flash-preview-20251217",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "nvidia-nemotron-3-nano-30b-a3b",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-5-2-chat-20251211",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-5-2-pro-20251211",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "relace-relace-search-20251208",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "z-ai-glm-4-6-20251208",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "amazon-nova-2-lite-v1",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "mistralai-ministral-14b-2512",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "mistralai-ministral-8b-2512",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "mistralai-ministral-3b-2512",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "mistralai-mistral-large-2512",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "deepseek-deepseek-v3-2-20251201",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "google-gemini-3-pro-image-preview-20251120",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "amazon-nova-premier-v1",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "perplexity-sonar-pro-search",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "mistralai-voxtral-small-24b-2507",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-oss-safeguard-20b",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "qwen-qwen3-vl-8b-instruct",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-5-image",
+  "priority": -16.0,
+  "reasons": "[\"may_disappear_soon\", \"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "google-gemini-2-5-flash-image",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "qwen-qwen3-vl-30b-a3b-instruct",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-5-pro-2025-10-06",
+  "priority": -16.0,
+  "reasons": "[\"may_disappear_soon\", \"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "z-ai-glm-4-6",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "deepseek-deepseek-v3-2-exp",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "thedrummer-cydonia-24b-v4-1",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "relace-relace-apply-3",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "qwen-qwen3-vl-235b-a22b-instruct",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "deepseek-deepseek-v3-1-terminus",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "qwen-qwen3-coder-flash",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "qwen-qwen3-next-80b-a3b-instruct-2509",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "nousresearch-hermes-4-405b",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "deepseek-deepseek-chat-v3-1",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "z-ai-glm-4-5v",
+  "priority": -16.0,
+  "reasons": "[\"may_disappear_soon\", \"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-5-mini-2025-08-07",
+  "priority": -16.0,
+  "reasons": "[\"may_disappear_soon\", \"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-oss-120b",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "anthropic-claude-4-1-opus-20250805",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "mistralai-codestral-2508",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "qwen-qwen3-coder-30b-a3b-instruct",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "qwen-qwen3-30b-a3b-instruct-2507",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "z-ai-glm-4-5",
+  "priority": -16.0,
+  "reasons": "[\"may_disappear_soon\", \"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "z-ai-glm-4-5-air",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "qwen-qwen3-coder-480b-a35b-07-25",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "bytedance-ui-tars-1-5-7b",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "google-gemini-2-5-flash-lite",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "qwen-qwen3-235b-a22b-07-25",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "venice-uncensored",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "tngtech-deepseek-r1t2-chimera",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "morph-morph-v3-large",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "morph-morph-v3-fast",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "mistralai-mistral-small-3-2-24b-instruct-2506",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-o3-pro-2025-06-10",
+  "priority": -16.0,
+  "reasons": "[\"may_disappear_soon\", \"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "google-gemini-2-5-pro-preview-06-05",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "deepseek-deepseek-r1-0528",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "meta-llama-llama-guard-4-12b",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "qwen-qwen3-30b-a3b-04-28",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "qwen-qwen3-14b-04-28",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "qwen-qwen3-32b-04-28",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-o3-2025-04-16",
+  "priority": -16.0,
+  "reasons": "[\"may_disappear_soon\", \"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-4-1-2025-04-14",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-4-1-mini-2025-04-14",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-4-1-nano-2025-04-14",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "meta-llama-llama-4-maverick-17b-128e-instruct",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "meta-llama-llama-4-scout-17b-16e-instruct",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "deepseek-deepseek-chat-v3-0324",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "mistralai-mistral-small-3-1-24b-instruct-2503",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "google-gemma-3-4b-it",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "google-gemma-3-12b-it",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "rekaai-reka-flash-3",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "google-gemma-3-27b-it",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "thedrummer-skyfall-36b-v2",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "perplexity-sonar-reasoning-pro",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "perplexity-sonar-pro",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "perplexity-sonar-deep-research",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "aion-labs-aion-rp-llama-3-1-8b",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "qwen-qwen2-5-vl-72b-instruct",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "qwen-qwen-plus-2025-01-25",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "mistralai-mistral-small-24b-instruct-2501",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "perplexity-sonar",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "microsoft-phi-4",
+  "priority": -16.0,
+  "reasons": "[\"may_disappear_soon\", \"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "deepseek-deepseek-chat-v3",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "cohere-command-r7b-12-2024",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "meta-llama-llama-3-3-70b-instruct",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "amazon-nova-lite-v1",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "amazon-nova-micro-v1",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "amazon-nova-pro-v1",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-4o-2024-11-20",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "qwen-qwen-2-5-coder-32b-instruct",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "thedrummer-unslopnemo-12b",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "meta-llama-llama-3-2-3b-instruct",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "qwen-qwen-2-5-72b-instruct",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "cohere-command-r-08-2024",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "sao10k-l3-lunaris-8b",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-4o-2024-08-06",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "meta-llama-llama-3-1-70b-instruct",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "meta-llama-llama-3-1-8b-instruct",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "mistralai-mistral-nemo",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-4o-mini",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-4o-mini-2024-07-18",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "google-gemma-2-27b-it",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-4o",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openai-gpt-4o-2024-05-13",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "gryphe-mythomax-l2-13b",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openrouter-auto",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openrouter-auto-code",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "typesafe-jev-router",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "nvidia-switchyard",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openrouter-auto-beta",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openrouter-fusion",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openrouter-pareto-code",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openrouter",
+  "priority": 59.0,
+  "reasons": "[\"coding_capable\", \"free_api_available\", \"newly_discovered\", \"no_benchmark\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "openrouter-bodybuilder",
+  "priority": -34.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\", \"paid_only\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "sst-opencode-v2-4-5",
+  "priority": 6.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "sst-opencode-v2-4-4",
+  "priority": 6.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ },
+ {
+  "attempts": 0,
+  "model_id": "sst-opencode-v2-4-3",
+  "priority": 6.0,
+  "reasons": "[\"newly_discovered\", \"no_api_access\", \"no_benchmark\"]",
+  "status": "NEEDS_BENCHMARK",
+  "updated_at": "2026-12-06T23:08:36Z"
+ }
+]

@@ -1,0 +1,57 @@
+name: Weekly maintenance (zero inference)
+
+# Reconciliation pass: forces a fresh scan, runs the opt-in identity probes,
+# refreshes published frontier baselines and reports stale results.
+# Still performs NO model inference.
+
+on:
+  schedule:
+    - cron: "23 7 * * 1"      # Mondays 07:23 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  maintain:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Restore the index
+        run: python -m sleuth import
+
+      - name: Fresh full scan + identity probes
+        run: python -m sleuth discover --force --probe
+
+      - name: Refresh published frontier baselines
+        run: python -m sleuth frontier refresh --force
+
+      - name: Recompute rankings
+        run: python -m sleuth rank --board overall
+
+      - name: Self-test
+        run: python -m sleuth selftest
+
+      - name: Data-quality checks
+        run: python -m sleuth validate
+
+      - name: Export dataset
+        run: python -m sleuth export
+
+      - name: Commit changes
+        run: |
+          git config user.name  "stealth-hub-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data/export docs
+          if git diff --cached --quiet; then
+            echo "No changes this week."
+          else
+            git commit -m "chore(data): weekly maintenance $(date -u +%Y-%m-%d)"
+            git push
+          fi

@@ -1,0 +1,9 @@
+# No third-party dependencies.
+#
+# The entire system runs on the Python 3.11+ standard library (sqlite3, urllib,
+# json, http.server, unittest). Nothing to install, nothing to pay for, and no
+# supply-chain surface. This file exists so tooling that expects it does not
+# fail, and to make that constraint explicit.
+#
+# Optional, only if you want to lint locally (not required to run anything):
+#   ruff

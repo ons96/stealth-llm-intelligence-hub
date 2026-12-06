@@ -1,0 +1,24 @@
+# --- local state (rebuilt from data/export/) --------------------------------
+data/hub.sqlite
+data/hub.sqlite-*
+data/backup-*.tar.gz
+data/_backup_stage/
+
+# --- caches -----------------------------------------------------------------
+.cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# --- secrets: never committed ----------------------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# --- editors / OS -----------------------------------------------------------
+.venv/
+node_modules/
+.DS_Store
+*.swp

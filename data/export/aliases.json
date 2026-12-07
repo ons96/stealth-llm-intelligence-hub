@@ -10421,5 +10421,40 @@
   "first_seen": "2026-12-07T04:23:44Z",
   "model_id": "stealth-fledge-alpha",
   "source_id": "huggingface_models"
+ },
+ {
+  "alias": "deepseek-v4.1-flash-ultra-fast",
+  "alias_key": "deepseek-v4-1-flash-ultra-fast",
+  "first_seen": "2026-12-07T19:43:06Z",
+  "model_id": "deepseek-deepseek-v4-1-flash-1017",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "DeepSeek V4.1 Flash Ultra Fast",
+  "alias_key": "deepseek-v4-1-flash-ultra-fast",
+  "first_seen": "2026-12-07T19:43:06Z",
+  "model_id": "deepseek-deepseek-v4-1-flash-1017",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "inclusionai/ling-3.2-flash-20261113",
+  "alias_key": "ling-3-2-flash-20261113",
+  "first_seen": "2026-12-07T19:43:06Z",
+  "model_id": "inclusionai-ling-3-2-flash-20261113",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "inclusionAI: Ling 3.2 Flash",
+  "alias_key": "inclusionai-ling-3-2-flash",
+  "first_seen": "2026-12-07T19:43:06Z",
+  "model_id": "inclusionai-ling-3-2-flash-20261113",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "inclusionai/ling-3.2-flash",
+  "alias_key": "inclusionai-ling-3-2-flash",
+  "first_seen": "2026-12-07T19:43:06Z",
+  "model_id": "inclusionai-ling-3-2-flash-20261113",
+  "source_id": "openrouter_models"
  }
 ]

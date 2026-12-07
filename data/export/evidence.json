@@ -1844,5 +1844,18 @@
   "status": "active",
   "url": "https://huggingface.co/stealth-model/fledge-alpha",
   "weight": 0.2
+ },
+ {
+  "claim": "OpenCode Zen maps 'deepseek-v4.1-flash-ultra-fast' to canonical id 'deepseek/deepseek-v4.1-flash-1017'",
+  "confidence": "Provider publishes a canonical mapping",
+  "detail": "{\"developer\": \"deepseek\", \"model\": \"deepseek/deepseek-v4.1-flash-1017\"}",
+  "id": "ev_45a5098031b69b0a",
+  "kind": "PROVIDER_CANONICAL_ID",
+  "model_id": "deepseek-deepseek-v4-1-flash-1017",
+  "observed_at": "2026-12-07T19:43:06Z",
+  "source_id": "opencode_zen_models",
+  "status": "active",
+  "url": "https://opencode.ai/zen/v1/models",
+  "weight": 0.9
  }
 ]

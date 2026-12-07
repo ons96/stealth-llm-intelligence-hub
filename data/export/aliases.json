@@ -10393,5 +10393,33 @@
   "first_seen": "2026-12-06T23:08:36Z",
   "model_id": "sst-opencode-v2-4-3",
   "source_id": "github_api"
+ },
+ {
+  "alias": "Baidu: ERNIE-5.5-Flash-Preview",
+  "alias_key": "baidu-ernie-5-5-flash-preview",
+  "first_seen": "2026-12-07T04:23:33Z",
+  "model_id": "baidu-ernie-5-5-flash-preview",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "stealth-model/iceman-contributor",
+  "alias_key": "stealth-model-iceman-contributor",
+  "first_seen": "2026-12-07T04:23:40Z",
+  "model_id": "stealth-iceman-contributor",
+  "source_id": "huggingface_models"
+ },
+ {
+  "alias": "stealth-model/crouton-alpha",
+  "alias_key": "stealth-model-crouton-alpha",
+  "first_seen": "2026-12-07T04:23:43Z",
+  "model_id": "stealth-crouton-alpha",
+  "source_id": "huggingface_models"
+ },
+ {
+  "alias": "stealth-model/fledge-alpha",
+  "alias_key": "fledge-alpha",
+  "first_seen": "2026-12-07T04:23:44Z",
+  "model_id": "stealth-fledge-alpha",
+  "source_id": "huggingface_models"
  }
 ]

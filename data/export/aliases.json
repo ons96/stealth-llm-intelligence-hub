@@ -10456,5 +10456,96 @@
   "first_seen": "2026-12-07T19:43:06Z",
   "model_id": "inclusionai-ling-3-2-flash-20261113",
   "source_id": "openrouter_models"
+ },
+ {
+  "alias": "amazon-ergo-1.0",
+  "alias_key": "amazon-ergo-1-0",
+  "first_seen": "2026-12-07T20:54:00Z",
+  "model_id": "amazon-ergo-1-0-20261201",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "Amazon Ergo 1.0",
+  "alias_key": "amazon-ergo-1-0",
+  "first_seen": "2026-12-07T20:54:00Z",
+  "model_id": "amazon-ergo-1-0-20261201",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "qwen/qwen4-35b-a3b:tee",
+  "alias_key": "qwen-qwen4-35b-a3b-tee",
+  "first_seen": "2026-12-07T20:54:00Z",
+  "model_id": "qwen-qwen4-35b-a3b-20261203",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "Qwen: Qwen4 35B A3B (TEE)",
+  "alias_key": "qwen-qwen4-35b-a3b-tee",
+  "first_seen": "2026-12-07T20:54:00Z",
+  "model_id": "qwen-qwen4-35b-a3b-20261203",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "Thinking Machines: Inkling 2 Mini (TEE)",
+  "alias_key": "thinking-machines-inkling-2-mini-tee",
+  "first_seen": "2026-12-07T20:54:00Z",
+  "model_id": "thinkingmachines-inkling-2-mini-20261120",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "thinkingmachines/inkling-2-mini:tee",
+  "alias_key": "inkling-2-mini-tee",
+  "first_seen": "2026-12-07T20:54:00Z",
+  "model_id": "thinkingmachines-inkling-2-mini-20261120",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "z-ai/glm-5.2:tee",
+  "alias_key": "glm-5-2-tee",
+  "first_seen": "2026-12-07T20:54:00Z",
+  "model_id": "z-ai-glm-5-2-20260616",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "Z.ai: GLM 5.2 (TEE)",
+  "alias_key": "z-ai-glm-5-2-tee",
+  "first_seen": "2026-12-07T20:54:00Z",
+  "model_id": "z-ai-glm-5-2-20260616",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "Z.ai: GLM 5.1 (TEE)",
+  "alias_key": "z-ai-glm-5-1-tee",
+  "first_seen": "2026-12-07T20:54:00Z",
+  "model_id": "z-ai-glm-5-1-20260406",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "z-ai/glm-5.1:tee",
+  "alias_key": "glm-5-1-tee",
+  "first_seen": "2026-12-07T20:54:00Z",
+  "model_id": "z-ai-glm-5-1-20260406",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "google/gemma-4-26b-a4b-it:tee",
+  "alias_key": "gemma-4-26b-a4b-it-tee",
+  "first_seen": "2026-12-07T20:54:00Z",
+  "model_id": "google-gemma-4-26b-a4b-it",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "Google: Gemma 4 26B A4B  (TEE)",
+  "alias_key": "google-gemma-4-26b-a4b-tee",
+  "first_seen": "2026-12-07T20:54:00Z",
+  "model_id": "google-gemma-4-26b-a4b-it",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "stealth-model/tinsel-alpha",
+  "alias_key": "tinsel-alpha",
+  "first_seen": "2026-12-07T20:54:07Z",
+  "model_id": "stealth-tinsel-alpha",
+  "source_id": "huggingface_models"
  }
 ]

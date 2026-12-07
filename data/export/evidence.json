@@ -1857,5 +1857,31 @@
   "status": "active",
   "url": "https://opencode.ai/zen/v1/models",
   "weight": 0.9
+ },
+ {
+  "claim": "OpenCode Zen maps 'amazon-ergo-1.0' to canonical id 'amazon/ergo-1.0'",
+  "confidence": "Provider publishes a canonical mapping",
+  "detail": "{\"developer\": \"amazon\", \"model\": \"amazon/ergo-1.0\"}",
+  "id": "ev_a1ec419520d21e47",
+  "kind": "PROVIDER_CANONICAL_ID",
+  "model_id": "amazon-ergo-1-0-20261201",
+  "observed_at": "2026-12-07T20:54:00Z",
+  "source_id": "opencode_zen_models",
+  "status": "active",
+  "url": "https://opencode.ai/zen/v1/models",
+  "weight": 0.9
+ },
+ {
+  "claim": "1 Hub repository match codename 'tinsel-alpha': stealth-model/tinsel-alpha",
+  "confidence": "A model repository matching the codename exists",
+  "detail": "{\"repos\": [\"stealth-model/tinsel-alpha\"], \"developer\": \"stealth-model\"}",
+  "id": "ev_fe2aeb60545cf967",
+  "kind": "HUB_EXISTENCE_PROBE",
+  "model_id": "stealth-tinsel-alpha",
+  "observed_at": "2026-12-07T20:54:07Z",
+  "source_id": "huggingface_models",
+  "status": "active",
+  "url": "https://huggingface.co/stealth-model/tinsel-alpha",
+  "weight": 0.2
  }
 ]

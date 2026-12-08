@@ -1883,5 +1883,70 @@
   "status": "active",
   "url": "https://huggingface.co/stealth-model/tinsel-alpha",
   "weight": 0.2
+ },
+ {
+  "claim": "Free LLM Roster lists meta/muse-ember-1.1 as free via OpenRouter",
+  "confidence": "Free-tier listing (availability, not identity)",
+  "detail": "{}",
+  "id": "ev_3d979ea77d98544d",
+  "kind": "FREE_TIER_CORROBORATION",
+  "model_id": "meta-muse-ember-1-1",
+  "observed_at": "2026-12-08T18:35:16Z",
+  "source_id": "llmroster_readme",
+  "status": "active",
+  "url": "https://llmroster.dev/",
+  "weight": 0.0
+ },
+ {
+  "claim": "OpenCode Zen maps 'muse-ember-1.1-free' to canonical id 'meta/muse-ember-1.1'",
+  "confidence": "Provider publishes a canonical mapping",
+  "detail": "{\"developer\": \"meta\", \"model\": \"meta/muse-ember-1.1\"}",
+  "id": "ev_879c68a97f2f2537",
+  "kind": "PROVIDER_CANONICAL_ID",
+  "model_id": "meta-muse-ember-1-1",
+  "observed_at": "2026-12-08T18:35:17Z",
+  "source_id": "opencode_zen_models",
+  "status": "active",
+  "url": "https://opencode.ai/zen/v1/models",
+  "weight": 0.9
+ },
+ {
+  "claim": "sst/opencode released v2.4.6",
+  "confidence": "Timing coincidence with a launch",
+  "detail": "{\"tag\": \"v2.4.6\"}",
+  "id": "ev_4e59355cf4deaad4",
+  "kind": "CIRCUMSTANTIAL_TIMING",
+  "model_id": "sst-opencode-v2-4-6",
+  "observed_at": "2026-12-08T18:35:22Z",
+  "source_id": "github_api",
+  "status": "active",
+  "url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.6",
+  "weight": 0.1
+ },
+ {
+  "claim": "sst/opencode released cli-rs-v0.1.0-preview.2",
+  "confidence": "Timing coincidence with a launch",
+  "detail": "{\"tag\": \"cli-rs-v0.1.0-preview.2\"}",
+  "id": "ev_11df981afedde111",
+  "kind": "CIRCUMSTANTIAL_TIMING",
+  "model_id": "sst-opencode-cli-rs-v0-1-0-preview-2",
+  "observed_at": "2026-12-08T18:35:22Z",
+  "source_id": "github_api",
+  "status": "active",
+  "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.2",
+  "weight": 0.1
+ },
+ {
+  "claim": "sst/opencode released cli-rs-v0.1.0-preview.1",
+  "confidence": "Timing coincidence with a launch",
+  "detail": "{\"tag\": \"cli-rs-v0.1.0-preview.1\"}",
+  "id": "ev_bea886ef7434103d",
+  "kind": "CIRCUMSTANTIAL_TIMING",
+  "model_id": "sst-opencode-cli-rs-v0-1-0-preview-1",
+  "observed_at": "2026-12-08T18:35:22Z",
+  "source_id": "github_api",
+  "status": "active",
+  "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.1",
+  "weight": 0.1
  }
 ]

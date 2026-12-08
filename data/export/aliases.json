@@ -10547,5 +10547,215 @@
   "first_seen": "2026-12-07T20:54:07Z",
   "model_id": "stealth-tinsel-alpha",
   "source_id": "huggingface_models"
+ },
+ {
+  "alias": "Meta: Muse Ember 1.1 (free)",
+  "alias_key": "meta-muse-ember-1-1-free",
+  "first_seen": "2026-12-08T18:35:16Z",
+  "model_id": "meta-muse-ember-1-1",
+  "source_id": "llmroster_readme"
+ },
+ {
+  "alias": "meta/muse-ember-1.1",
+  "alias_key": "muse-ember-1-1",
+  "first_seen": "2026-12-08T18:35:16Z",
+  "model_id": "meta-muse-ember-1-1",
+  "source_id": "llmroster_readme"
+ },
+ {
+  "alias": "meta/muse-ember-1",
+  "alias_key": "meta-muse-ember-1",
+  "first_seen": "2026-12-08T18:35:17Z",
+  "model_id": "meta-muse-ember-1",
+  "source_id": "llmroster_feed"
+ },
+ {
+  "alias": "Muse Ember 1.1 Free",
+  "alias_key": "muse-ember-1-1",
+  "first_seen": "2026-12-08T18:35:17Z",
+  "model_id": "meta-muse-ember-1-1",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "muse-ember-1.1-free",
+  "alias_key": "muse-ember-1-1",
+  "first_seen": "2026-12-08T18:35:17Z",
+  "model_id": "meta-muse-ember-1-1",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "Google: Nano Banana 3",
+  "alias_key": "google-nano-banana-3",
+  "first_seen": "2026-12-08T18:35:18Z",
+  "model_id": "google-gemini-nano-banana-3-20261208",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "google/gemini-nano-banana-3-20261208",
+  "alias_key": "google-gemini-nano-banana-3-20261208",
+  "first_seen": "2026-12-08T18:35:18Z",
+  "model_id": "google-gemini-nano-banana-3-20261208",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "google/gemini-nano-banana-3",
+  "alias_key": "gemini-nano-banana-3",
+  "first_seen": "2026-12-08T18:35:18Z",
+  "model_id": "google-gemini-nano-banana-3-20261208",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "meta/muse-ember-1.1-20261208",
+  "alias_key": "meta-muse-ember-1-1-20261208",
+  "first_seen": "2026-12-08T18:35:18Z",
+  "model_id": "meta-muse-ember-1-1",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "meta/muse-ember-1.1:free",
+  "alias_key": "muse-ember-1-1",
+  "first_seen": "2026-12-08T18:35:18Z",
+  "model_id": "meta-muse-ember-1-1",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "Amazon Ergo (TEE)",
+  "alias_key": "amazon-ergo-tee",
+  "first_seen": "2026-12-08T18:35:18Z",
+  "model_id": "amazon-ergo-1-0-20261201",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "amazon/ergo-1.0:tee",
+  "alias_key": "ergo-1-0-tee",
+  "first_seen": "2026-12-08T18:35:18Z",
+  "model_id": "amazon-ergo-1-0-20261201",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "Google: Nano Banana 2.1 (batch)",
+  "alias_key": "google-nano-banana-2-1-batch",
+  "first_seen": "2026-12-08T18:35:18Z",
+  "model_id": "google-gemini-nano-banana-2-1",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "google/gemini-nano-banana-2.1:batch",
+  "alias_key": "google-gemini-nano-banana-2-1-batch",
+  "first_seen": "2026-12-08T18:35:18Z",
+  "model_id": "google-gemini-nano-banana-2-1",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "qwen/qwen3.8-27b:tee",
+  "alias_key": "qwen-qwen3-8-27b-tee",
+  "first_seen": "2026-12-08T18:35:18Z",
+  "model_id": "qwen-qwen3-8-27b-20260814",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "Qwen: Qwen3.8 27B (TEE)",
+  "alias_key": "qwen-qwen3-8-27b-tee",
+  "first_seen": "2026-12-08T18:35:18Z",
+  "model_id": "qwen-qwen3-8-27b-20260814",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "google/gemini-3.1-flash-lite-image:batch",
+  "alias_key": "gemini-3-1-flash-lite-image-batch",
+  "first_seen": "2026-12-08T18:35:18Z",
+  "model_id": "google-gemini-3-1-flash-lite-image-20260630",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image) (batch)",
+  "alias_key": "google-nano-banana-2-lite-gemini-3-1-flash-lite-image-batch",
+  "first_seen": "2026-12-08T18:35:18Z",
+  "model_id": "google-gemini-3-1-flash-lite-image-20260630",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "Qwen: Qwen3.6 27B (TEE)",
+  "alias_key": "qwen-qwen3-6-27b-tee",
+  "first_seen": "2026-12-08T18:35:18Z",
+  "model_id": "qwen-qwen3-6-27b-20260422",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "qwen/qwen3.6-27b:tee",
+  "alias_key": "qwen-qwen3-6-27b-tee",
+  "first_seen": "2026-12-08T18:35:18Z",
+  "model_id": "qwen-qwen3-6-27b-20260422",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "google/gemma-4-31b-it:tee",
+  "alias_key": "google-gemma-4-31b-it-tee",
+  "first_seen": "2026-12-08T18:35:18Z",
+  "model_id": "google-gemma-4-31b-it",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "Google: Gemma 4 31B (TEE)",
+  "alias_key": "google-gemma-4-31b-tee",
+  "first_seen": "2026-12-08T18:35:18Z",
+  "model_id": "google-gemma-4-31b-it",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "qwen/qwen3.5-27b:tee",
+  "alias_key": "qwen-qwen3-5-27b-tee",
+  "first_seen": "2026-12-08T18:35:18Z",
+  "model_id": "qwen-qwen3-5-27b-20260224",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "Qwen: Qwen3.5-27B (TEE)",
+  "alias_key": "qwen-qwen3-5-27b-tee",
+  "first_seen": "2026-12-08T18:35:18Z",
+  "model_id": "qwen-qwen3-5-27b-20260224",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "sst/opencode v2.4.6",
+  "alias_key": "opencode-v2-4-6",
+  "first_seen": "2026-12-08T18:35:22Z",
+  "model_id": "sst-opencode-v2-4-6",
+  "source_id": "github_api"
+ },
+ {
+  "alias": "sst/opencode@v2.4.6",
+  "alias_key": "opencode-v2-4-6",
+  "first_seen": "2026-12-08T18:35:22Z",
+  "model_id": "sst-opencode-v2-4-6",
+  "source_id": "github_api"
+ },
+ {
+  "alias": "sst/opencode cli-rs-v0.1.0-preview.2",
+  "alias_key": "opencode-cli-rs-v0-1-0-preview-2",
+  "first_seen": "2026-12-08T18:35:22Z",
+  "model_id": "sst-opencode-cli-rs-v0-1-0-preview-2",
+  "source_id": "github_api"
+ },
+ {
+  "alias": "sst/opencode@cli-rs-v0.1.0-preview.2",
+  "alias_key": "opencode-cli-rs-v0-1-0-preview-2",
+  "first_seen": "2026-12-08T18:35:22Z",
+  "model_id": "sst-opencode-cli-rs-v0-1-0-preview-2",
+  "source_id": "github_api"
+ },
+ {
+  "alias": "sst/opencode@cli-rs-v0.1.0-preview.1",
+  "alias_key": "sst-opencode-cli-rs-v0-1-0-preview-1",
+  "first_seen": "2026-12-08T18:35:22Z",
+  "model_id": "sst-opencode-cli-rs-v0-1-0-preview-1",
+  "source_id": "github_api"
+ },
+ {
+  "alias": "sst/opencode cli-rs-v0.1.0-preview.1",
+  "alias_key": "sst-opencode-cli-rs-v0-1-0-preview-1",
+  "first_seen": "2026-12-08T18:35:22Z",
+  "model_id": "sst-opencode-cli-rs-v0-1-0-preview-1",
+  "source_id": "github_api"
  }
 ]

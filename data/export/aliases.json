@@ -10757,5 +10757,152 @@
   "first_seen": "2026-12-08T18:35:22Z",
   "model_id": "sst-opencode-cli-rs-v0-1-0-preview-1",
   "source_id": "github_api"
+ },
+ {
+  "alias": "Seedance 2.5",
+  "alias_key": "seedance-2-5",
+  "first_seen": "2026-12-09T21:09:16Z",
+  "model_id": "bytedance-seed-seedance-2-5",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "bytedance-seed/seedance-2.5",
+  "alias_key": "bytedance-seed-seedance-2-5",
+  "first_seen": "2026-12-09T21:09:16Z",
+  "model_id": "bytedance-seed-seedance-2-5",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "seedance-2.5",
+  "alias_key": "seedance-2-5",
+  "first_seen": "2026-12-09T21:09:16Z",
+  "model_id": "bytedance-seed-seedance-2-5",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "Qwen3.8 Omni Flash",
+  "alias_key": "qwen3-8-omni-flash",
+  "first_seen": "2026-12-09T21:09:16Z",
+  "model_id": "alibaba-qwen3-8-omni-flash",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "qwen3.8-omni-flash",
+  "alias_key": "qwen3-8-omni-flash",
+  "first_seen": "2026-12-09T21:09:16Z",
+  "model_id": "alibaba-qwen3-8-omni-flash",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "alibaba/qwen3.8-omni-flash",
+  "alias_key": "qwen3-8-omni-flash",
+  "first_seen": "2026-12-09T21:09:16Z",
+  "model_id": "alibaba-qwen3-8-omni-flash",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "seedance-2.5-flash",
+  "alias_key": "seedance-2-5-flash",
+  "first_seen": "2026-12-09T21:09:16Z",
+  "model_id": "bytedance-seed-seedance-2-5-flash",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "Seedance 2.5 Flash",
+  "alias_key": "seedance-2-5-flash",
+  "first_seen": "2026-12-09T21:09:16Z",
+  "model_id": "bytedance-seed-seedance-2-5-flash",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "bytedance-seed/seedance-2.5-flash",
+  "alias_key": "seedance-2-5-flash",
+  "first_seen": "2026-12-09T21:09:16Z",
+  "model_id": "bytedance-seed-seedance-2-5-flash",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "google/veo-3.1-generate-preview",
+  "alias_key": "google-veo-3-1-generate-preview",
+  "first_seen": "2026-12-09T21:09:16Z",
+  "model_id": "google-veo-3-1-generate-preview",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "veo-3.1",
+  "alias_key": "veo-3-1",
+  "first_seen": "2026-12-09T21:09:16Z",
+  "model_id": "google-veo-3-1-generate-preview",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "Veo 3.1",
+  "alias_key": "veo-3-1",
+  "first_seen": "2026-12-09T21:09:16Z",
+  "model_id": "google-veo-3-1-generate-preview",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "Veo 3.1 Fast",
+  "alias_key": "veo-3-1-fast",
+  "first_seen": "2026-12-09T21:09:16Z",
+  "model_id": "google-veo-3-1-fast-generate-preview",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "veo-3.1-fast",
+  "alias_key": "veo-3-1-fast",
+  "first_seen": "2026-12-09T21:09:16Z",
+  "model_id": "google-veo-3-1-fast-generate-preview",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "google/veo-3.1-fast-generate-preview",
+  "alias_key": "google-veo-3-1-fast-generate-preview",
+  "first_seen": "2026-12-09T21:09:16Z",
+  "model_id": "google-veo-3-1-fast-generate-preview",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "sst/opencode v2.5.1",
+  "alias_key": "sst-opencode-v2-5-1",
+  "first_seen": "2026-12-09T21:09:21Z",
+  "model_id": "sst-opencode-v2-5-1",
+  "source_id": "github_api"
+ },
+ {
+  "alias": "sst/opencode@v2.5.1",
+  "alias_key": "sst-opencode-v2-5-1",
+  "first_seen": "2026-12-09T21:09:21Z",
+  "model_id": "sst-opencode-v2-5-1",
+  "source_id": "github_api"
+ },
+ {
+  "alias": "sst/opencode v2.5.0",
+  "alias_key": "sst-opencode-v2-5-0",
+  "first_seen": "2026-12-09T21:09:21Z",
+  "model_id": "sst-opencode-v2-5-0",
+  "source_id": "github_api"
+ },
+ {
+  "alias": "sst/opencode@v2.5.0",
+  "alias_key": "sst-opencode-v2-5-0",
+  "first_seen": "2026-12-09T21:09:21Z",
+  "model_id": "sst-opencode-v2-5-0",
+  "source_id": "github_api"
+ },
+ {
+  "alias": "sst/opencode cli-rs-v0.1.0-preview.4",
+  "alias_key": "opencode-cli-rs-v0-1-0-preview-4",
+  "first_seen": "2026-12-09T21:09:21Z",
+  "model_id": "sst-opencode-cli-rs-v0-1-0-preview-4",
+  "source_id": "github_api"
+ },
+ {
+  "alias": "sst/opencode@cli-rs-v0.1.0-preview.4",
+  "alias_key": "opencode-cli-rs-v0-1-0-preview-4",
+  "first_seen": "2026-12-09T21:09:21Z",
+  "model_id": "sst-opencode-cli-rs-v0-1-0-preview-4",
+  "source_id": "github_api"
  }
 ]

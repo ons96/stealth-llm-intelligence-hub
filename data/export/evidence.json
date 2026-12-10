@@ -2052,5 +2052,44 @@
   "status": "active",
   "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.4",
   "weight": 0.1
+ },
+ {
+  "claim": "OpenCode Zen maps 'flint-v1.1-free' to canonical id 'recursive/flint-v1.1'",
+  "confidence": "Provider publishes a canonical mapping",
+  "detail": "{\"developer\": \"recursive\", \"model\": \"recursive/flint-v1.1\"}",
+  "id": "ev_9bdaac119aa70d76",
+  "kind": "PROVIDER_CANONICAL_ID",
+  "model_id": "recursive-flint-v1-1",
+  "observed_at": "2026-12-10T22:52:53Z",
+  "source_id": "opencode_zen_models",
+  "status": "active",
+  "url": "https://opencode.ai/zen/v1/models",
+  "weight": 0.9
+ },
+ {
+  "claim": "OpenCode Zen maps 'gemini-nano-banana-3' to canonical id 'google/gemini-nano-banana-3'",
+  "confidence": "Provider publishes a canonical mapping",
+  "detail": "{\"developer\": \"google\", \"model\": \"google/gemini-nano-banana-3\"}",
+  "id": "ev_67d854593a5bbc1a",
+  "kind": "PROVIDER_CANONICAL_ID",
+  "model_id": "google-gemini-nano-banana-3-20261208",
+  "observed_at": "2026-12-10T22:52:53Z",
+  "source_id": "opencode_zen_models",
+  "status": "active",
+  "url": "https://opencode.ai/zen/v1/models",
+  "weight": 0.9
+ },
+ {
+  "claim": "sst/opencode released cli-rs-v0.1.0-preview.5",
+  "confidence": "Timing coincidence with a launch",
+  "detail": "{\"tag\": \"cli-rs-v0.1.0-preview.5\"}",
+  "id": "ev_654d70703e6c34a2",
+  "kind": "CIRCUMSTANTIAL_TIMING",
+  "model_id": "sst-opencode-cli-rs-v0-1-0-preview-5",
+  "observed_at": "2026-12-10T22:52:57Z",
+  "source_id": "github_api",
+  "status": "active",
+  "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.5",
+  "weight": 0.1
  }
 ]

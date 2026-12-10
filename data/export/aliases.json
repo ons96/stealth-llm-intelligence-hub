@@ -10904,5 +10904,47 @@
   "first_seen": "2026-12-09T21:09:21Z",
   "model_id": "sst-opencode-cli-rs-v0-1-0-preview-4",
   "source_id": "github_api"
+ },
+ {
+  "alias": "Flint 1.1 Free",
+  "alias_key": "flint-1-1",
+  "first_seen": "2026-12-10T22:52:53Z",
+  "model_id": "recursive-flint-v1-1",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "flint-v1.1-free",
+  "alias_key": "flint-v1-1",
+  "first_seen": "2026-12-10T22:52:53Z",
+  "model_id": "recursive-flint-v1-1",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "Nano Banana 3",
+  "alias_key": "nano-banana-3",
+  "first_seen": "2026-12-10T22:52:53Z",
+  "model_id": "google-gemini-nano-banana-3-20261208",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "gemini-nano-banana-3",
+  "alias_key": "gemini-nano-banana-3",
+  "first_seen": "2026-12-10T22:52:53Z",
+  "model_id": "google-gemini-nano-banana-3-20261208",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "sst/opencode cli-rs-v0.1.0-preview.5",
+  "alias_key": "opencode-cli-rs-v0-1-0-preview-5",
+  "first_seen": "2026-12-10T22:52:57Z",
+  "model_id": "sst-opencode-cli-rs-v0-1-0-preview-5",
+  "source_id": "github_api"
+ },
+ {
+  "alias": "sst/opencode@cli-rs-v0.1.0-preview.5",
+  "alias_key": "opencode-cli-rs-v0-1-0-preview-5",
+  "first_seen": "2026-12-10T22:52:57Z",
+  "model_id": "sst-opencode-cli-rs-v0-1-0-preview-5",
+  "source_id": "github_api"
  }
 ]

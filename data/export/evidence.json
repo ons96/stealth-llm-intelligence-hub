@@ -2091,5 +2091,70 @@
   "status": "active",
   "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.5",
   "weight": 0.1
+ },
+ {
+  "claim": "OpenCode Zen maps 'seedream-5.5' to canonical id 'bytedance-seed/seedream-5.5'",
+  "confidence": "Provider publishes a canonical mapping",
+  "detail": "{\"developer\": \"bytedance-seed\", \"model\": \"bytedance-seed/seedream-5.5\"}",
+  "id": "ev_355cb4af4105a9ac",
+  "kind": "PROVIDER_CANONICAL_ID",
+  "model_id": "bytedance-seed-seedream-5-5",
+  "observed_at": "2026-12-11T23:37:20Z",
+  "source_id": "opencode_zen_models",
+  "status": "active",
+  "url": "https://opencode.ai/zen/v1/models",
+  "weight": 0.9
+ },
+ {
+  "claim": "OpenCode Zen maps 'gpt-6.3-astra' to canonical id 'openai/gpt-6.3-astra'",
+  "confidence": "Provider publishes a canonical mapping",
+  "detail": "{\"developer\": \"openai\", \"model\": \"openai/gpt-6.3-astra\"}",
+  "id": "ev_e5cccc0258df5b01",
+  "kind": "PROVIDER_CANONICAL_ID",
+  "model_id": "openai-gpt-6-3-astra",
+  "observed_at": "2026-12-11T23:37:20Z",
+  "source_id": "opencode_zen_models",
+  "status": "active",
+  "url": "https://opencode.ai/zen/v1/models",
+  "weight": 0.9
+ },
+ {
+  "claim": "OpenCode Zen maps 'grok-voice-tts-1.0' to canonical id 'xai/grok-tts'",
+  "confidence": "Provider publishes a canonical mapping",
+  "detail": "{\"developer\": \"xai\", \"model\": \"xai/grok-tts\"}",
+  "id": "ev_ac2a253a06e5129a",
+  "kind": "PROVIDER_CANONICAL_ID",
+  "model_id": "xai-grok-tts",
+  "observed_at": "2026-12-11T23:37:20Z",
+  "source_id": "opencode_zen_models",
+  "status": "active",
+  "url": "https://opencode.ai/zen/v1/models",
+  "weight": 0.9
+ },
+ {
+  "claim": "sst/opencode released process-daemon-v0.6.1",
+  "confidence": "Timing coincidence with a launch",
+  "detail": "{\"tag\": \"process-daemon-v0.6.1\"}",
+  "id": "ev_96d0f28d15cd0d54",
+  "kind": "CIRCUMSTANTIAL_TIMING",
+  "model_id": "sst-opencode-process-daemon-v0-6-1",
+  "observed_at": "2026-12-11T23:37:25Z",
+  "source_id": "github_api",
+  "status": "active",
+  "url": "https://github.com/anomalyco/opencode/releases/tag/process-daemon-v0.6.1",
+  "weight": 0.1
+ },
+ {
+  "claim": "sst/opencode released cli-rs-v0.1.0-preview.6",
+  "confidence": "Timing coincidence with a launch",
+  "detail": "{\"tag\": \"cli-rs-v0.1.0-preview.6\"}",
+  "id": "ev_ad0e4b53a4b28f74",
+  "kind": "CIRCUMSTANTIAL_TIMING",
+  "model_id": "sst-opencode-cli-rs-v0-1-0-preview-6",
+  "observed_at": "2026-12-11T23:37:25Z",
+  "source_id": "github_api",
+  "status": "active",
+  "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.6",
+  "weight": 0.1
  }
 ]

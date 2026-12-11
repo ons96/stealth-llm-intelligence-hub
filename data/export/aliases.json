@@ -10946,5 +10946,124 @@
   "first_seen": "2026-12-10T22:52:57Z",
   "model_id": "sst-opencode-cli-rs-v0-1-0-preview-5",
   "source_id": "github_api"
+ },
+ {
+  "alias": "seedream-5.5",
+  "alias_key": "seedream-5-5",
+  "first_seen": "2026-12-11T23:37:20Z",
+  "model_id": "bytedance-seed-seedream-5-5",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "Seedream 5.5",
+  "alias_key": "seedream-5-5",
+  "first_seen": "2026-12-11T23:37:20Z",
+  "model_id": "bytedance-seed-seedream-5-5",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "bytedance-seed/seedream-5.5",
+  "alias_key": "seedream-5-5",
+  "first_seen": "2026-12-11T23:37:20Z",
+  "model_id": "bytedance-seed-seedream-5-5",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "openai/gpt-6.3-astra",
+  "alias_key": "gpt-6-3-astra",
+  "first_seen": "2026-12-11T23:37:20Z",
+  "model_id": "openai-gpt-6-3-astra",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "gpt-6.3-astra",
+  "alias_key": "gpt-6-3-astra",
+  "first_seen": "2026-12-11T23:37:20Z",
+  "model_id": "openai-gpt-6-3-astra",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "GPT-6.3 Astra",
+  "alias_key": "gpt-6-3-astra",
+  "first_seen": "2026-12-11T23:37:20Z",
+  "model_id": "openai-gpt-6-3-astra",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "xai/grok-tts",
+  "alias_key": "grok-tts",
+  "first_seen": "2026-12-11T23:37:20Z",
+  "model_id": "xai-grok-tts",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "Grok Voice TTS 1.0",
+  "alias_key": "grok-voice-tts-1-0",
+  "first_seen": "2026-12-11T23:37:20Z",
+  "model_id": "xai-grok-tts",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "grok-voice-tts-1.0",
+  "alias_key": "grok-voice-tts-1-0",
+  "first_seen": "2026-12-11T23:37:20Z",
+  "model_id": "xai-grok-tts",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "openai/gpt-6.3-astra-20261211",
+  "alias_key": "openai-gpt-6-3-astra-20261211",
+  "first_seen": "2026-12-11T23:37:20Z",
+  "model_id": "openai-gpt-6-3-astra",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "OpenAI: GPT-6.3 Astra",
+  "alias_key": "openai-gpt-6-3-astra",
+  "first_seen": "2026-12-11T23:37:20Z",
+  "model_id": "openai-gpt-6-3-astra",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "openai/gpt-6.3-astra:batch",
+  "alias_key": "gpt-6-3-astra-batch",
+  "first_seen": "2026-12-11T23:37:20Z",
+  "model_id": "openai-gpt-6-3-astra",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "OpenAI: GPT-6.3 Astra (batch)",
+  "alias_key": "openai-gpt-6-3-astra-batch",
+  "first_seen": "2026-12-11T23:37:20Z",
+  "model_id": "openai-gpt-6-3-astra",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "sst/opencode@process-daemon-v0.6.1",
+  "alias_key": "sst-opencode-process-daemon-v0-6-1",
+  "first_seen": "2026-12-11T23:37:25Z",
+  "model_id": "sst-opencode-process-daemon-v0-6-1",
+  "source_id": "github_api"
+ },
+ {
+  "alias": "sst/opencode process-daemon-v0.6.1",
+  "alias_key": "sst-opencode-process-daemon-v0-6-1",
+  "first_seen": "2026-12-11T23:37:25Z",
+  "model_id": "sst-opencode-process-daemon-v0-6-1",
+  "source_id": "github_api"
+ },
+ {
+  "alias": "sst/opencode@cli-rs-v0.1.0-preview.6",
+  "alias_key": "sst-opencode-cli-rs-v0-1-0-preview-6",
+  "first_seen": "2026-12-11T23:37:25Z",
+  "model_id": "sst-opencode-cli-rs-v0-1-0-preview-6",
+  "source_id": "github_api"
+ },
+ {
+  "alias": "sst/opencode cli-rs-v0.1.0-preview.6",
+  "alias_key": "sst-opencode-cli-rs-v0-1-0-preview-6",
+  "first_seen": "2026-12-11T23:37:25Z",
+  "model_id": "sst-opencode-cli-rs-v0-1-0-preview-6",
+  "source_id": "github_api"
  }
 ]

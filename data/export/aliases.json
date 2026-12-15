@@ -11275,5 +11275,75 @@
   "first_seen": "2026-12-13T21:44:48Z",
   "model_id": "openai-whisper-large-v3-turbo",
   "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "Z.ai: GLM 5.3 (free)",
+  "alias_key": "z-ai-glm-5-3-free",
+  "first_seen": "2026-12-15T01:54:50Z",
+  "model_id": "z-ai-glm-5-3-20260816",
+  "source_id": "llmroster_readme"
+ },
+ {
+  "alias": "Z.ai: GLM Latest (free)",
+  "alias_key": "z-ai-glm-latest-free",
+  "first_seen": "2026-12-15T01:54:50Z",
+  "model_id": "z-ai-glm-latest",
+  "source_id": "llmroster_readme"
+ },
+ {
+  "alias": "DeepSeek V4.1 Flash",
+  "alias_key": "deepseek-v4-1-flash",
+  "first_seen": "2026-12-15T01:54:51Z",
+  "model_id": "deepseek-deepseek-v4-1-flash-1017",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "DeepSeek V4.1 Flash Fast",
+  "alias_key": "deepseek-v4-1-flash-fast",
+  "first_seen": "2026-12-15T01:54:51Z",
+  "model_id": "deepseek-deepseek-v4-1-flash-1214",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "deepseek/deepseek-v4.1-flash-1214",
+  "alias_key": "deepseek-v4-1-flash-1214",
+  "first_seen": "2026-12-15T01:54:51Z",
+  "model_id": "deepseek-deepseek-v4-1-flash-1214",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "deepseek-v4.1-flash-fast",
+  "alias_key": "deepseek-v4-1-flash-fast",
+  "first_seen": "2026-12-15T01:54:51Z",
+  "model_id": "deepseek-deepseek-v4-1-flash-1214",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "DeepSeek: DeepSeek V4.1 Flash 1214",
+  "alias_key": "deepseek-deepseek-v4-1-flash-1214",
+  "first_seen": "2026-12-15T01:54:51Z",
+  "model_id": "deepseek-deepseek-v4-1-flash-1214",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "deepseek/deepseek-v4.1-flash-20261214",
+  "alias_key": "deepseek-deepseek-v4-1-flash-20261214",
+  "first_seen": "2026-12-15T01:54:51Z",
+  "model_id": "deepseek-deepseek-v4-1-flash-1214",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "~z-ai/glm-latest:free",
+  "alias_key": "z-ai-glm-latest",
+  "first_seen": "2026-12-15T01:54:51Z",
+  "model_id": "z-ai-glm-latest",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "z-ai/glm-5.3:free",
+  "alias_key": "z-ai-glm-5-3",
+  "first_seen": "2026-12-15T01:54:51Z",
+  "model_id": "z-ai-glm-5-3-20260816",
+  "source_id": "openrouter_models"
  }
 ]

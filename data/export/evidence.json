@@ -2286,5 +2286,44 @@
   "status": "active",
   "url": "https://opencode.ai/zen/v1/models",
   "weight": 0.9
+ },
+ {
+  "claim": "Free LLM Roster lists z-ai/glm-5.3 as free via OpenRouter",
+  "confidence": "Free-tier listing (availability, not identity)",
+  "detail": "{}",
+  "id": "ev_16330dcb73f833ef",
+  "kind": "FREE_TIER_CORROBORATION",
+  "model_id": "z-ai-glm-5-3-20260816",
+  "observed_at": "2026-12-15T01:54:50Z",
+  "source_id": "llmroster_readme",
+  "status": "active",
+  "url": "https://llmroster.dev/",
+  "weight": 0.0
+ },
+ {
+  "claim": "Free LLM Roster lists ~z-ai/glm-latest as free via OpenRouter",
+  "confidence": "Free-tier listing (availability, not identity)",
+  "detail": "{}",
+  "id": "ev_bf7339db145f793f",
+  "kind": "FREE_TIER_CORROBORATION",
+  "model_id": "z-ai-glm-latest",
+  "observed_at": "2026-12-15T01:54:50Z",
+  "source_id": "llmroster_readme",
+  "status": "active",
+  "url": "https://llmroster.dev/",
+  "weight": 0.0
+ },
+ {
+  "claim": "OpenCode Zen maps 'deepseek-v4.1-flash-fast' to canonical id 'deepseek/deepseek-v4.1-flash-1214'",
+  "confidence": "Provider publishes a canonical mapping",
+  "detail": "{\"developer\": \"deepseek\", \"model\": \"deepseek/deepseek-v4.1-flash-1214\"}",
+  "id": "ev_9b35f62058674697",
+  "kind": "PROVIDER_CANONICAL_ID",
+  "model_id": "deepseek-deepseek-v4-1-flash-1214",
+  "observed_at": "2026-12-15T01:54:51Z",
+  "source_id": "opencode_zen_models",
+  "status": "active",
+  "url": "https://opencode.ai/zen/v1/models",
+  "weight": 0.9
  }
 ]

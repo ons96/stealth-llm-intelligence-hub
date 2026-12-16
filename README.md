@@ -347,6 +347,23 @@ to the surviving model and retires the other.
    deployments are paid: they are recorded so availability is complete, and are
    hard-blocked from ever being called.
 
+## Boundary with sibling indexes
+
+Ownership split, to stop duplicate collectors:
+
+| Repo | Owns |
+|---|---|
+| `stealth-llm-intelligence-hub` (this repo) | Model identity: codename-to-model resolution, deployment tracking, identity evidence, deterministic benchmarking |
+| `free-llm-index` | Provider index and public leaderboard scraping (2x/day) |
+| `free-llm-provider-research` | Source-verified provider research notes |
+
+Rule: if the question is "what is this codename really?", it belongs here.
+If the question is "which providers list it and at what rank?", it belongs
+in `free-llm-index`. Provider-signup and key work belongs in neither; see
+`llm-provider-manager`.
+
+---
+
 ## Next improvements worth making
 
 1. Add a `--judge` free-model grader for open-ended prompts, gated behind the

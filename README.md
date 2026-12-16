@@ -21,6 +21,7 @@ no third-party Python packages.
 | Deduplicate aliases across providers | **working** — 1,488 aliases resolved |
 | Track identity evidence with graded confidence | **working** — 142 evidence records |
 | Detect and preserve removals / renames | **working** — append-only history |
+| Deployment change alerts | **working** - daily digest posted to the alert issue when deployments appear, disappear or change |
 | Persistent, explainable testing queue | **working** |
 | Free-only API gate before any request | **working** — three independent gates |
 | Deterministic benchmark grading (no LLM judge) | **working** — 8 graders, 28 prompts |
@@ -300,7 +301,7 @@ per table).
 
 | Workflow | Schedule | Inference |
 |---|---|---|
-| `daily-discovery.yml` | 06:17 UTC daily | none |
+| `daily-discovery.yml` | 06:17 UTC daily | none (posts a change digest to the "Stealth hub deployment alerts" issue when the deployment set changes) |
 | `weekly-maintenance.yml` | Mondays 07:23 UTC | none |
 | `pages.yml` | on `docs/**` change | none |
 
@@ -312,6 +313,11 @@ attempts to enable Pages automatically; if your account policy blocks that, the
 toggle above is the only manual action needed.
 
 ---
+
+## Router feed
+
+Routers can consume `data/export/deployments.json` and `models.json` directly.
+Field definitions, freshness rules and ownership boundary: [ROUTER-FEED.md](ROUTER-FEED.md).
 
 ## Data model
 

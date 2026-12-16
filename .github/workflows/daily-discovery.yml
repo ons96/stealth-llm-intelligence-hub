@@ -12,6 +12,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: hub-daily
@@ -32,6 +33,9 @@ jobs:
       - name: Environment
         run: python -V && python -c "import sqlite3; print('sqlite', sqlite3.sqlite_version)"
 
+      - name: Keep the previous deployments export for the alert diff
+        run: cp data/export/deployments.json /tmp/deployments-old.json
+
       - name: Restore the index from the committed JSON export
         run: python -m sleuth import
 
@@ -43,6 +47,28 @@ jobs:
 
       - name: Export dataset
         run: python -m sleuth export
+
+      - name: Deployment change digest
+        id: alerts
+        run: |
+          set +e
+          python3 scripts/diff-alerts.py /tmp/deployments-old.json data/export/deployments.json --out /tmp/alert-digest.md
+          code=$?
+          set -e
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          echo "digest exit code $code"
+
+      - name: Post digest to alert issue
+        if: steps.alerts.outputs.code == '2'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          issue=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search 'in:title "Stealth hub deployment alerts"' --json number --jq '.[0].number // empty')
+          if [ -z "$issue" ]; then
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "Stealth hub deployment alerts" --body "Auto-posted deployment change digests from scripts/diff-alerts.py (task-board #1512). Each comment lists appeared, disappeared and identity-changed deployments."
+            issue=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search 'in:title "Stealth hub deployment alerts"' --json number --jq '.[0].number // empty')
+          fi
+          gh issue comment "$issue" --repo "$GITHUB_REPOSITORY" --body-file /tmp/alert-digest.md
 
       - name: Commit changes
         run: |

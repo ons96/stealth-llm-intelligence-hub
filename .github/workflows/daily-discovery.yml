@@ -65,8 +65,8 @@ jobs:
         run: |
           issue=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search 'in:title "Stealth hub deployment alerts"' --json number --jq '.[0].number // empty')
           if [ -z "$issue" ]; then
-            gh issue create --repo "$GITHUB_REPOSITORY" --title "Stealth hub deployment alerts" --body "Auto-posted deployment change digests from scripts/diff-alerts.py (task-board #1512). Each comment lists appeared, disappeared and identity-changed deployments."
-            issue=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search 'in:title "Stealth hub deployment alerts"' --json number --jq '.[0].number // empty')
+            url=$(gh issue create --repo "$GITHUB_REPOSITORY" --title "Stealth hub deployment alerts" --body "Auto-posted deployment change digests from scripts/diff-alerts.py (task-board #1512). Each comment lists appeared, disappeared and identity-changed deployments.")
+            issue=${url##*/}
           fi
           gh issue comment "$issue" --repo "$GITHUB_REPOSITORY" --body-file /tmp/alert-digest.md
 

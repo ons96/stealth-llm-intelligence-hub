@@ -380,3 +380,5 @@ in `free-llm-index`. Provider-signup and key work belongs in neither; see
 MIT.
 
 test-clean-line 2026-12-16
+
+DUMMY_TEST_KEY=sk-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA

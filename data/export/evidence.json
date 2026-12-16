@@ -2364,5 +2364,18 @@
   "status": "active",
   "url": "https://opencode.ai/zen/v1/models",
   "weight": 0.9
+ },
+ {
+  "claim": "OpenCode Zen maps 'gemini-decision-2' to canonical id 'google/gemini-decision-2'",
+  "confidence": "Provider publishes a canonical mapping",
+  "detail": "{\"developer\": \"google\", \"model\": \"google/gemini-decision-2\"}",
+  "id": "ev_615125ceb4b926b6",
+  "kind": "PROVIDER_CANONICAL_ID",
+  "model_id": "google-gemini-decision-2",
+  "observed_at": "2026-12-16T16:18:39Z",
+  "source_id": "opencode_zen_models",
+  "status": "active",
+  "url": "https://opencode.ai/zen/v1/models",
+  "weight": 0.9
  }
 ]

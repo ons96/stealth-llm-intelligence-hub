@@ -11492,5 +11492,33 @@
   "first_seen": "2026-12-16T02:23:37Z",
   "model_id": "deepseek-deepseek-v4-1-flash-1214",
   "source_id": "openrouter_models"
+ },
+ {
+  "alias": "google/gemini-decision-2",
+  "alias_key": "google-gemini-decision-2",
+  "first_seen": "2026-12-16T16:18:39Z",
+  "model_id": "google-gemini-decision-2",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "Gemini Decision 2",
+  "alias_key": "gemini-decision-2",
+  "first_seen": "2026-12-16T16:18:39Z",
+  "model_id": "google-gemini-decision-2",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "gemini-decision-2",
+  "alias_key": "gemini-decision-2",
+  "first_seen": "2026-12-16T16:18:39Z",
+  "model_id": "google-gemini-decision-2",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "Meta: Muse Ember 1.1",
+  "alias_key": "meta-muse-ember-1-1",
+  "first_seen": "2026-12-16T16:18:39Z",
+  "model_id": "meta-muse-ember-1-1",
+  "source_id": "openrouter_models"
  }
 ]

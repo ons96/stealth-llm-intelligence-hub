@@ -2325,5 +2325,44 @@
   "status": "active",
   "url": "https://opencode.ai/zen/v1/models",
   "weight": 0.9
+ },
+ {
+  "claim": "OpenCode Zen maps 'deepseek-v4.1-flash-free' to canonical id 'deepseek/deepseek-v4.1-flash-1214'",
+  "confidence": "Provider publishes a canonical mapping",
+  "detail": "{\"developer\": \"deepseek\", \"model\": \"deepseek/deepseek-v4.1-flash-1214\"}",
+  "id": "ev_efeed7c265766b73",
+  "kind": "PROVIDER_CANONICAL_ID",
+  "model_id": "deepseek-deepseek-v4-1-flash-1214",
+  "observed_at": "2026-12-16T02:23:37Z",
+  "source_id": "opencode_zen_models",
+  "status": "active",
+  "url": "https://opencode.ai/zen/v1/models",
+  "weight": 0.9
+ },
+ {
+  "claim": "OpenCode Zen maps 'deepseek-v4.1-flash' to canonical id 'deepseek/deepseek-v4.1-flash-1214'",
+  "confidence": "Provider publishes a canonical mapping",
+  "detail": "{\"developer\": \"deepseek\", \"model\": \"deepseek/deepseek-v4.1-flash-1214\"}",
+  "id": "ev_12a0d39c86a5ca4f",
+  "kind": "PROVIDER_CANONICAL_ID",
+  "model_id": "deepseek-deepseek-v4-1-flash-1214",
+  "observed_at": "2026-12-16T02:23:37Z",
+  "source_id": "opencode_zen_models",
+  "status": "active",
+  "url": "https://opencode.ai/zen/v1/models",
+  "weight": 0.9
+ },
+ {
+  "claim": "OpenCode Zen maps 'deepseek-v4.1-flash-ultra-fast' to canonical id 'deepseek/deepseek-v4.1-flash-1214'",
+  "confidence": "Provider publishes a canonical mapping",
+  "detail": "{\"developer\": \"deepseek\", \"model\": \"deepseek/deepseek-v4.1-flash-1214\"}",
+  "id": "ev_9adbeb70e6b9a493",
+  "kind": "PROVIDER_CANONICAL_ID",
+  "model_id": "deepseek-deepseek-v4-1-flash-1214",
+  "observed_at": "2026-12-16T02:23:37Z",
+  "source_id": "opencode_zen_models",
+  "status": "active",
+  "url": "https://opencode.ai/zen/v1/models",
+  "weight": 0.9
  }
 ]

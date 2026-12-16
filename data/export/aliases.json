@@ -11345,5 +11345,152 @@
   "first_seen": "2026-12-15T01:54:51Z",
   "model_id": "z-ai-glm-5-3-20260816",
   "source_id": "openrouter_models"
+ },
+ {
+  "alias": "DeepSeek V4.1 Flash 1214 Free",
+  "alias_key": "deepseek-v4-1-flash-1214",
+  "first_seen": "2026-12-16T02:23:37Z",
+  "model_id": "deepseek-deepseek-v4-1-flash-1214",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "deepseek-v4.1-flash-free",
+  "alias_key": "deepseek-v4-1-flash",
+  "first_seen": "2026-12-16T02:23:37Z",
+  "model_id": "deepseek-deepseek-v4-1-flash-1214",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "DeepSeek V4.1 Flash 1214",
+  "alias_key": "deepseek-v4-1-flash-1214",
+  "first_seen": "2026-12-16T02:23:37Z",
+  "model_id": "deepseek-deepseek-v4-1-flash-1214",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "deepseek-v4.1-flash",
+  "alias_key": "deepseek-v4-1-flash",
+  "first_seen": "2026-12-16T02:23:37Z",
+  "model_id": "deepseek-deepseek-v4-1-flash-1214",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "DeepSeek V4.1 Flash 1214 Ultra Fast",
+  "alias_key": "deepseek-v4-1-flash-1214-ultra-fast",
+  "first_seen": "2026-12-16T02:23:37Z",
+  "model_id": "deepseek-deepseek-v4-1-flash-1214",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "deepseek-v4.1-flash-ultra-fast",
+  "alias_key": "deepseek-v4-1-flash-ultra-fast",
+  "first_seen": "2026-12-16T02:23:37Z",
+  "model_id": "deepseek-deepseek-v4-1-flash-1214",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "DeepSeek V4.1 Flash 1214 Fast",
+  "alias_key": "deepseek-v4-1-flash-1214-fast",
+  "first_seen": "2026-12-16T02:23:37Z",
+  "model_id": "deepseek-deepseek-v4-1-flash-1214",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "google/lyria-4",
+  "alias_key": "google-lyria-4",
+  "first_seen": "2026-12-16T02:23:37Z",
+  "model_id": "google-lyria-4-20261215",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "Google: Lyria 4",
+  "alias_key": "google-lyria-4",
+  "first_seen": "2026-12-16T02:23:37Z",
+  "model_id": "google-lyria-4-20261215",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "google/lyria-4-20261215",
+  "alias_key": "google-lyria-4-20261215",
+  "first_seen": "2026-12-16T02:23:37Z",
+  "model_id": "google-lyria-4-20261215",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "MagicPath: Juice 1",
+  "alias_key": "magicpath-juice-1",
+  "first_seen": "2026-12-16T02:23:37Z",
+  "model_id": "juice-juice-1-20261215",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "juice/juice-1-20261215",
+  "alias_key": "juice-1-20261215",
+  "first_seen": "2026-12-16T02:23:37Z",
+  "model_id": "juice-juice-1-20261215",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "juice/juice-1",
+  "alias_key": "juice-juice-1",
+  "first_seen": "2026-12-16T02:23:37Z",
+  "model_id": "juice-juice-1-20261215",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "Qwen: Qwen3.8 Flash Next",
+  "alias_key": "qwen-qwen3-8-flash-next",
+  "first_seen": "2026-12-16T02:23:37Z",
+  "model_id": "qwen-qwen3-8-flash-next-20260826",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "qwen/qwen3.8-flash-next-20260826",
+  "alias_key": "qwen3-8-flash-next-20260826",
+  "first_seen": "2026-12-16T02:23:37Z",
+  "model_id": "qwen-qwen3-8-flash-next-20260826",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "qwen/qwen3.8-flash-next",
+  "alias_key": "qwen-qwen3-8-flash-next",
+  "first_seen": "2026-12-16T02:23:37Z",
+  "model_id": "qwen-qwen3-8-flash-next-20260826",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "ScaleDown: Toolcall Fast (free)",
+  "alias_key": "scaledown-toolcall-fast-free",
+  "first_seen": "2026-12-16T02:23:37Z",
+  "model_id": "scaledown-toolcall-fast-20261215",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "scaledown/toolcall-fast-20261215",
+  "alias_key": "toolcall-fast-20261215",
+  "first_seen": "2026-12-16T02:23:37Z",
+  "model_id": "scaledown-toolcall-fast-20261215",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "scaledown/toolcall-fast:free",
+  "alias_key": "scaledown-toolcall-fast",
+  "first_seen": "2026-12-16T02:23:37Z",
+  "model_id": "scaledown-toolcall-fast-20261215",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "deepseek/deepseek-v4.1-flash-1214:batch",
+  "alias_key": "deepseek-deepseek-v4-1-flash-1214-batch",
+  "first_seen": "2026-12-16T02:23:37Z",
+  "model_id": "deepseek-deepseek-v4-1-flash-1214",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+  "alias_key": "deepseek-deepseek-v4-1-flash-1214-batch",
+  "first_seen": "2026-12-16T02:23:37Z",
+  "model_id": "deepseek-deepseek-v4-1-flash-1214",
+  "source_id": "openrouter_models"
  }
 ]

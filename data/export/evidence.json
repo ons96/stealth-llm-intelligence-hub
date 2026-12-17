@@ -2377,5 +2377,70 @@
   "status": "active",
   "url": "https://opencode.ai/zen/v1/models",
   "weight": 0.9
+ },
+ {
+  "claim": "Free LLM Roster lists scaledown/toolcall-fast as free via OpenRouter",
+  "confidence": "Free-tier listing (availability, not identity)",
+  "detail": "{}",
+  "id": "ev_80fc2c720a8881ab",
+  "kind": "FREE_TIER_CORROBORATION",
+  "model_id": "scaledown-toolcall-fast-20261215",
+  "observed_at": "2026-12-17T13:12:43Z",
+  "source_id": "llmroster_readme",
+  "status": "active",
+  "url": "https://llmroster.dev/",
+  "weight": 0.0
+ },
+ {
+  "claim": "OpenCode Zen maps 'muse-image-2.0' to canonical id 'meta/muse-image-2.0'",
+  "confidence": "Provider publishes a canonical mapping",
+  "detail": "{\"developer\": \"meta\", \"model\": \"meta/muse-image-2.0\"}",
+  "id": "ev_e927c6cd5e5fd2f7",
+  "kind": "PROVIDER_CANONICAL_ID",
+  "model_id": "meta-muse-image-2-0",
+  "observed_at": "2026-12-17T13:12:44Z",
+  "source_id": "opencode_zen_models",
+  "status": "active",
+  "url": "https://opencode.ai/zen/v1/models",
+  "weight": 0.9
+ },
+ {
+  "claim": "OpenCode Zen maps 'muse-video-2.0' to canonical id 'meta/muse-video-2.0'",
+  "confidence": "Provider publishes a canonical mapping",
+  "detail": "{\"developer\": \"meta\", \"model\": \"meta/muse-video-2.0\"}",
+  "id": "ev_8545203b9eff81d7",
+  "kind": "PROVIDER_CANONICAL_ID",
+  "model_id": "meta-muse-video-2-0",
+  "observed_at": "2026-12-17T13:12:44Z",
+  "source_id": "opencode_zen_models",
+  "status": "active",
+  "url": "https://opencode.ai/zen/v1/models",
+  "weight": 0.9
+ },
+ {
+  "claim": "sst/opencode released v2.6.1",
+  "confidence": "Timing coincidence with a launch",
+  "detail": "{\"tag\": \"v2.6.1\"}",
+  "id": "ev_b2315cda5dd18ce3",
+  "kind": "CIRCUMSTANTIAL_TIMING",
+  "model_id": "sst-opencode-v2-6-1",
+  "observed_at": "2026-12-17T13:12:48Z",
+  "source_id": "github_api",
+  "status": "active",
+  "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.1",
+  "weight": 0.1
+ },
+ {
+  "claim": "sst/opencode released v2.6.0",
+  "confidence": "Timing coincidence with a launch",
+  "detail": "{\"tag\": \"v2.6.0\"}",
+  "id": "ev_5f65aec518dc5a80",
+  "kind": "CIRCUMSTANTIAL_TIMING",
+  "model_id": "sst-opencode-v2-6-0",
+  "observed_at": "2026-12-17T13:12:48Z",
+  "source_id": "github_api",
+  "status": "active",
+  "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.0",
+  "weight": 0.1
  }
 ]

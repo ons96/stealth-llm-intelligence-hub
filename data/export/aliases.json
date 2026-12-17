@@ -11520,5 +11520,82 @@
   "first_seen": "2026-12-16T16:18:39Z",
   "model_id": "meta-muse-ember-1-1",
   "source_id": "openrouter_models"
+ },
+ {
+  "alias": "scaledown/toolcall-fast",
+  "alias_key": "scaledown-toolcall-fast",
+  "first_seen": "2026-12-17T13:12:43Z",
+  "model_id": "scaledown-toolcall-fast-20261215",
+  "source_id": "llmroster_readme"
+ },
+ {
+  "alias": "muse-image-2.0",
+  "alias_key": "muse-image-2-0",
+  "first_seen": "2026-12-17T13:12:44Z",
+  "model_id": "meta-muse-image-2-0",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "meta/muse-image-2.0",
+  "alias_key": "meta-muse-image-2-0",
+  "first_seen": "2026-12-17T13:12:44Z",
+  "model_id": "meta-muse-image-2-0",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "Muse Image 2",
+  "alias_key": "muse-image-2",
+  "first_seen": "2026-12-17T13:12:44Z",
+  "model_id": "meta-muse-image-2-0",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "muse-video-2.0",
+  "alias_key": "muse-video-2-0",
+  "first_seen": "2026-12-17T13:12:44Z",
+  "model_id": "meta-muse-video-2-0",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "Muse Video 2",
+  "alias_key": "muse-video-2",
+  "first_seen": "2026-12-17T13:12:44Z",
+  "model_id": "meta-muse-video-2-0",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "meta/muse-video-2.0",
+  "alias_key": "meta-muse-video-2-0",
+  "first_seen": "2026-12-17T13:12:44Z",
+  "model_id": "meta-muse-video-2-0",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "sst/opencode@v2.6.1",
+  "alias_key": "opencode-v2-6-1",
+  "first_seen": "2026-12-17T13:12:48Z",
+  "model_id": "sst-opencode-v2-6-1",
+  "source_id": "github_api"
+ },
+ {
+  "alias": "sst/opencode v2.6.1",
+  "alias_key": "opencode-v2-6-1",
+  "first_seen": "2026-12-17T13:12:48Z",
+  "model_id": "sst-opencode-v2-6-1",
+  "source_id": "github_api"
+ },
+ {
+  "alias": "sst/opencode v2.6.0",
+  "alias_key": "opencode-v2-6-0",
+  "first_seen": "2026-12-17T13:12:48Z",
+  "model_id": "sst-opencode-v2-6-0",
+  "source_id": "github_api"
+ },
+ {
+  "alias": "sst/opencode@v2.6.0",
+  "alias_key": "opencode-v2-6-0",
+  "first_seen": "2026-12-17T13:12:48Z",
+  "model_id": "sst-opencode-v2-6-0",
+  "source_id": "github_api"
  }
 ]

@@ -2442,5 +2442,31 @@
   "status": "active",
   "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.0",
   "weight": 0.1
+ },
+ {
+  "claim": "sst/opencode released v2.6.4",
+  "confidence": "Timing coincidence with a launch",
+  "detail": "{\"tag\": \"v2.6.4\"}",
+  "id": "ev_6e32856113d57e47",
+  "kind": "CIRCUMSTANTIAL_TIMING",
+  "model_id": "sst-opencode-v2-6-4",
+  "observed_at": "2026-12-18T12:52:16Z",
+  "source_id": "github_api",
+  "status": "active",
+  "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.4",
+  "weight": 0.1
+ },
+ {
+  "claim": "sst/opencode released v2.6.3",
+  "confidence": "Timing coincidence with a launch",
+  "detail": "{\"tag\": \"v2.6.3\"}",
+  "id": "ev_d21003790770d5f4",
+  "kind": "CIRCUMSTANTIAL_TIMING",
+  "model_id": "sst-opencode-v2-6-3",
+  "observed_at": "2026-12-18T12:52:16Z",
+  "source_id": "github_api",
+  "status": "active",
+  "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.3",
+  "weight": 0.1
  }
 ]

@@ -11597,5 +11597,89 @@
   "first_seen": "2026-12-17T13:12:48Z",
   "model_id": "sst-opencode-v2-6-0",
   "source_id": "github_api"
+ },
+ {
+  "alias": "mistralai/mistral-5-flash",
+  "alias_key": "mistral-5-flash",
+  "first_seen": "2026-12-18T12:52:11Z",
+  "model_id": "mistralai-mistral-5-flash-20261217",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "mistralai/mistral-5-flash-20261217",
+  "alias_key": "mistralai-mistral-5-flash-20261217",
+  "first_seen": "2026-12-18T12:52:11Z",
+  "model_id": "mistralai-mistral-5-flash-20261217",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "Mistral: Mistral 5 Flash",
+  "alias_key": "mistral-mistral-5-flash",
+  "first_seen": "2026-12-18T12:52:11Z",
+  "model_id": "mistralai-mistral-5-flash-20261217",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "mistralai/mistral-5-nano-20261217",
+  "alias_key": "mistralai-mistral-5-nano-20261217",
+  "first_seen": "2026-12-18T12:52:11Z",
+  "model_id": "mistralai-mistral-5-nano-20261217",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "mistralai/mistral-5-nano",
+  "alias_key": "mistral-5-nano",
+  "first_seen": "2026-12-18T12:52:11Z",
+  "model_id": "mistralai-mistral-5-nano-20261217",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "Mistral: Mistral 5 Nano",
+  "alias_key": "mistral-mistral-5-nano",
+  "first_seen": "2026-12-18T12:52:11Z",
+  "model_id": "mistralai-mistral-5-nano-20261217",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "deepseek/deepseek-v4.1-flash-1214:tee",
+  "alias_key": "deepseek-deepseek-v4-1-flash-1214-tee",
+  "first_seen": "2026-12-18T12:52:11Z",
+  "model_id": "deepseek-deepseek-v4-1-flash-1214",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
+  "alias_key": "deepseek-deepseek-v4-1-flash-1214-tee",
+  "first_seen": "2026-12-18T12:52:11Z",
+  "model_id": "deepseek-deepseek-v4-1-flash-1214",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "sst/opencode@v2.6.4",
+  "alias_key": "opencode-v2-6-4",
+  "first_seen": "2026-12-18T12:52:16Z",
+  "model_id": "sst-opencode-v2-6-4",
+  "source_id": "github_api"
+ },
+ {
+  "alias": "sst/opencode v2.6.4",
+  "alias_key": "opencode-v2-6-4",
+  "first_seen": "2026-12-18T12:52:16Z",
+  "model_id": "sst-opencode-v2-6-4",
+  "source_id": "github_api"
+ },
+ {
+  "alias": "sst/opencode v2.6.3",
+  "alias_key": "sst-opencode-v2-6-3",
+  "first_seen": "2026-12-18T12:52:16Z",
+  "model_id": "sst-opencode-v2-6-3",
+  "source_id": "github_api"
+ },
+ {
+  "alias": "sst/opencode@v2.6.3",
+  "alias_key": "sst-opencode-v2-6-3",
+  "first_seen": "2026-12-18T12:52:16Z",
+  "model_id": "sst-opencode-v2-6-3",
+  "source_id": "github_api"
  }
 ]

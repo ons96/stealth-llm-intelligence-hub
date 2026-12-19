@@ -2468,5 +2468,70 @@
   "status": "active",
   "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.3",
   "weight": 0.1
+ },
+ {
+  "claim": "OpenCode Zen maps 'jev-1.16' to canonical id 'typesafe/jev-1.16.0'",
+  "confidence": "Provider publishes a canonical mapping",
+  "detail": "{\"developer\": \"typesafe\", \"model\": \"typesafe/jev-1.16.0\"}",
+  "id": "ev_ca5d70fd4176767d",
+  "kind": "PROVIDER_CANONICAL_ID",
+  "model_id": "typesafe-jev-1-16-0",
+  "observed_at": "2026-12-19T12:17:12Z",
+  "source_id": "opencode_zen_models",
+  "status": "active",
+  "url": "https://opencode.ai/zen/v1/models",
+  "weight": 0.9
+ },
+ {
+  "claim": "OpenCode Zen maps 'gemini-helium' to canonical id 'google/gemini-helium'",
+  "confidence": "Provider publishes a canonical mapping",
+  "detail": "{\"developer\": \"google\", \"model\": \"google/gemini-helium\"}",
+  "id": "ev_cc267faf32c232c2",
+  "kind": "PROVIDER_CANONICAL_ID",
+  "model_id": "google-gemini-helium",
+  "observed_at": "2026-12-19T12:17:12Z",
+  "source_id": "opencode_zen_models",
+  "status": "active",
+  "url": "https://opencode.ai/zen/v1/models",
+  "weight": 0.9
+ },
+ {
+  "claim": "OpenCode Zen maps 'muse-ember-1.1' to canonical id 'meta/muse-ember-1.1'",
+  "confidence": "Provider publishes a canonical mapping",
+  "detail": "{\"developer\": \"meta\", \"model\": \"meta/muse-ember-1.1\"}",
+  "id": "ev_ee7639c2764e1a10",
+  "kind": "PROVIDER_CANONICAL_ID",
+  "model_id": "meta-muse-ember-1-1",
+  "observed_at": "2026-12-19T12:17:12Z",
+  "source_id": "opencode_zen_models",
+  "status": "active",
+  "url": "https://opencode.ai/zen/v1/models",
+  "weight": 0.9
+ },
+ {
+  "claim": "OpenCode Zen maps 'glm-5.3-fast' to canonical id 'zhipuai/glm-5.3'",
+  "confidence": "Provider publishes a canonical mapping",
+  "detail": "{\"developer\": \"zhipuai\", \"model\": \"zhipuai/glm-5.3\"}",
+  "id": "ev_dd940b60cbbbcf06",
+  "kind": "PROVIDER_CANONICAL_ID",
+  "model_id": "zhipuai-glm-5-3",
+  "observed_at": "2026-12-19T12:17:12Z",
+  "source_id": "opencode_zen_models",
+  "status": "active",
+  "url": "https://opencode.ai/zen/v1/models",
+  "weight": 0.9
+ },
+ {
+  "claim": "OpenCode Zen maps 'kimi-k3.1-pro-fast' to canonical id 'moonshotai/kimi-k3.1-pro'",
+  "confidence": "Provider publishes a canonical mapping",
+  "detail": "{\"developer\": \"moonshotai\", \"model\": \"moonshotai/kimi-k3.1-pro\"}",
+  "id": "ev_e3c2766d2d0f2e4a",
+  "kind": "PROVIDER_CANONICAL_ID",
+  "model_id": "moonshotai-kimi-k3-1-pro",
+  "observed_at": "2026-12-19T12:17:12Z",
+  "source_id": "opencode_zen_models",
+  "status": "active",
+  "url": "https://opencode.ai/zen/v1/models",
+  "weight": 0.9
  }
 ]

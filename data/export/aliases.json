@@ -11681,5 +11681,264 @@
   "first_seen": "2026-12-18T12:52:16Z",
   "model_id": "sst-opencode-v2-6-3",
   "source_id": "github_api"
+ },
+ {
+  "alias": "jev-1.16",
+  "alias_key": "jev-1-16",
+  "first_seen": "2026-12-19T12:17:12Z",
+  "model_id": "typesafe-jev-1-16-0",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "Jev 1.16",
+  "alias_key": "jev-1-16",
+  "first_seen": "2026-12-19T12:17:12Z",
+  "model_id": "typesafe-jev-1-16-0",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "typesafe/jev-1.16.0",
+  "alias_key": "typesafe-jev-1-16-0",
+  "first_seen": "2026-12-19T12:17:12Z",
+  "model_id": "typesafe-jev-1-16-0",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "Gemini Helium",
+  "alias_key": "gemini-helium",
+  "first_seen": "2026-12-19T12:17:12Z",
+  "model_id": "google-gemini-helium",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "google/gemini-helium",
+  "alias_key": "google-gemini-helium",
+  "first_seen": "2026-12-19T12:17:12Z",
+  "model_id": "google-gemini-helium",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "gemini-helium",
+  "alias_key": "gemini-helium",
+  "first_seen": "2026-12-19T12:17:12Z",
+  "model_id": "google-gemini-helium",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "Muse Ember 1.1",
+  "alias_key": "muse-ember-1-1",
+  "first_seen": "2026-12-19T12:17:12Z",
+  "model_id": "meta-muse-ember-1-1",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "muse-ember-1.1",
+  "alias_key": "muse-ember-1-1",
+  "first_seen": "2026-12-19T12:17:12Z",
+  "model_id": "meta-muse-ember-1-1",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "glm-5.3-fast",
+  "alias_key": "glm-5-3-fast",
+  "first_seen": "2026-12-19T12:17:12Z",
+  "model_id": "zhipuai-glm-5-3",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "GLM-5.3 Fast",
+  "alias_key": "glm-5-3-fast",
+  "first_seen": "2026-12-19T12:17:12Z",
+  "model_id": "zhipuai-glm-5-3",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "Kimi K3.1 Pro Fast",
+  "alias_key": "kimi-k3-1-pro-fast",
+  "first_seen": "2026-12-19T12:17:12Z",
+  "model_id": "moonshotai-kimi-k3-1-pro",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "kimi-k3.1-pro-fast",
+  "alias_key": "kimi-k3-1-pro-fast",
+  "first_seen": "2026-12-19T12:17:12Z",
+  "model_id": "moonshotai-kimi-k3-1-pro",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "prime-intellect/intellect-4-20261218",
+  "alias_key": "intellect-4-20261218",
+  "first_seen": "2026-12-19T12:17:12Z",
+  "model_id": "prime-intellect-intellect-4-20261218",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "Prime Intellect: INTELLECT-4",
+  "alias_key": "prime-intellect-intellect-4",
+  "first_seen": "2026-12-19T12:17:12Z",
+  "model_id": "prime-intellect-intellect-4-20261218",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "prime-intellect/intellect-4",
+  "alias_key": "intellect-4",
+  "first_seen": "2026-12-19T12:17:12Z",
+  "model_id": "prime-intellect-intellect-4-20261218",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "prime-intellect/intellect-4:free",
+  "alias_key": "intellect-4",
+  "first_seen": "2026-12-19T12:17:12Z",
+  "model_id": "prime-intellect-intellect-4-20261218",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "Prime Intellect: INTELLECT-4 (free)",
+  "alias_key": "prime-intellect-intellect-4-free",
+  "first_seen": "2026-12-19T12:17:12Z",
+  "model_id": "prime-intellect-intellect-4-20261218",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "meta/muse-glimmer-1.5-20261218",
+  "alias_key": "meta-muse-glimmer-1-5-20261218",
+  "first_seen": "2026-12-19T12:17:12Z",
+  "model_id": "meta-muse-glimmer-1-5-20261218",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "meta/muse-glimmer-1.5",
+  "alias_key": "meta-muse-glimmer-1-5",
+  "first_seen": "2026-12-19T12:17:12Z",
+  "model_id": "meta-muse-glimmer-1-5-20261218",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "Meta: Muse Glimmer 1.5",
+  "alias_key": "meta-muse-glimmer-1-5",
+  "first_seen": "2026-12-19T12:17:12Z",
+  "model_id": "meta-muse-glimmer-1-5-20261218",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "~google/gemini-helium-latest",
+  "alias_key": "google-gemini-helium-latest",
+  "first_seen": "2026-12-19T12:17:12Z",
+  "model_id": "google-gemini-helium-latest",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "Google: Gemini Helium Latest",
+  "alias_key": "google-gemini-helium-latest",
+  "first_seen": "2026-12-19T12:17:12Z",
+  "model_id": "google-gemini-helium-latest",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "Google: Gemini Helium",
+  "alias_key": "google-gemini-helium",
+  "first_seen": "2026-12-19T12:17:12Z",
+  "model_id": "google-gemini-helium",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "google/gemini-helium-20261218",
+  "alias_key": "gemini-helium-20261218",
+  "first_seen": "2026-12-19T12:17:12Z",
+  "model_id": "google-gemini-helium",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "google/gemini-helium:batch",
+  "alias_key": "google-gemini-helium-batch",
+  "first_seen": "2026-12-19T12:17:12Z",
+  "model_id": "google-gemini-helium",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "Google: Gemini Helium (batch)",
+  "alias_key": "google-gemini-helium-batch",
+  "first_seen": "2026-12-19T12:17:12Z",
+  "model_id": "google-gemini-helium",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "Nex AGI: Nex-IC",
+  "alias_key": "nex-agi-nex-ic",
+  "first_seen": "2026-12-19T12:17:12Z",
+  "model_id": "nex-agi-nex-ic-20261217",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "nex-agi/nex-ic",
+  "alias_key": "nex-ic",
+  "first_seen": "2026-12-19T12:17:12Z",
+  "model_id": "nex-agi-nex-ic-20261217",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "nex-agi/nex-ic-20261217",
+  "alias_key": "nex-agi-nex-ic-20261217",
+  "first_seen": "2026-12-19T12:17:12Z",
+  "model_id": "nex-agi-nex-ic-20261217",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "qwen/qwen4-35b-a3b:batch",
+  "alias_key": "qwen-qwen4-35b-a3b-batch",
+  "first_seen": "2026-12-19T12:17:12Z",
+  "model_id": "qwen-qwen4-35b-a3b-20261203",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "Qwen: Qwen4 35B A3B (batch)",
+  "alias_key": "qwen-qwen4-35b-a3b-batch",
+  "first_seen": "2026-12-19T12:17:12Z",
+  "model_id": "qwen-qwen4-35b-a3b-20261203",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "Amazon Ergo (batch)",
+  "alias_key": "amazon-ergo-batch",
+  "first_seen": "2026-12-19T12:17:12Z",
+  "model_id": "amazon-ergo-1-0-20261201",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "amazon/ergo-1.0:batch",
+  "alias_key": "ergo-1-0-batch",
+  "first_seen": "2026-12-19T12:17:12Z",
+  "model_id": "amazon-ergo-1-0-20261201",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "MoonshotAI: Kimi K3 (TEE)",
+  "alias_key": "moonshotai-kimi-k3-tee",
+  "first_seen": "2026-12-19T12:17:13Z",
+  "model_id": "moonshotai-kimi-k3",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "moonshotai/kimi-k3:tee",
+  "alias_key": "kimi-k3-tee",
+  "first_seen": "2026-12-19T12:17:13Z",
+  "model_id": "moonshotai-kimi-k3",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "~moonshotai/kimi-latest:tee",
+  "alias_key": "moonshotai-kimi-latest-tee",
+  "first_seen": "2026-12-19T12:17:13Z",
+  "model_id": "moonshotai-kimi-latest",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "MoonshotAI: Kimi Latest (TEE)",
+  "alias_key": "moonshotai-kimi-latest-tee",
+  "first_seen": "2026-12-19T12:17:13Z",
+  "model_id": "moonshotai-kimi-latest",
+  "source_id": "openrouter_models"
  }
 ]

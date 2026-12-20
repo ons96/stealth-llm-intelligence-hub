@@ -11940,5 +11940,96 @@
   "first_seen": "2026-12-19T12:17:13Z",
   "model_id": "moonshotai-kimi-latest",
   "source_id": "openrouter_models"
+ },
+ {
+  "alias": "R",
+  "alias_key": "r",
+  "first_seen": "2026-12-20T12:25:27Z",
+  "model_id": "stealth-ll-alpha",
+  "source_id": "artificialwatch_stealth"
+ },
+ {
+  "alias": "R",
+  "alias_key": "r",
+  "first_seen": "2026-12-20T12:25:27Z",
+  "model_id": "stealth-cat-jam",
+  "source_id": "artificialwatch_stealth"
+ },
+ {
+  "alias": "minimax/MiniMax-M3.1-Flash",
+  "alias_key": "minimax-m3-1-flash",
+  "first_seen": "2026-12-20T12:25:29Z",
+  "model_id": "minimax-minimax-m3-1-flash-20261019",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "MiniMax M3.1 Flash",
+  "alias_key": "minimax-m3-1-flash",
+  "first_seen": "2026-12-20T12:25:29Z",
+  "model_id": "minimax-minimax-m3-1-flash-20261019",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "minimax-m3.1-flash",
+  "alias_key": "minimax-m3-1-flash",
+  "first_seen": "2026-12-20T12:25:29Z",
+  "model_id": "minimax-minimax-m3-1-flash-20261019",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "Hy4",
+  "alias_key": "hy4",
+  "first_seen": "2026-12-20T12:25:29Z",
+  "model_id": "tencent-hy4-20261104",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "hy4",
+  "alias_key": "hy4",
+  "first_seen": "2026-12-20T12:25:29Z",
+  "model_id": "tencent-hy4-20261104",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "nemotron-3.5-super-vl",
+  "alias_key": "nemotron-3-5-super-vl",
+  "first_seen": "2026-12-20T12:25:29Z",
+  "model_id": "nvidia-nemotron-3-5-super-vl",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "Nemotron 3.5 Super VL",
+  "alias_key": "nemotron-3-5-super-vl",
+  "first_seen": "2026-12-20T12:25:29Z",
+  "model_id": "nvidia-nemotron-3-5-super-vl",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "sst/opencode v2.6.6",
+  "alias_key": "opencode-v2-6-6",
+  "first_seen": "2026-12-20T12:25:33Z",
+  "model_id": "sst-opencode-v2-6-6",
+  "source_id": "github_api"
+ },
+ {
+  "alias": "sst/opencode@v2.6.6",
+  "alias_key": "opencode-v2-6-6",
+  "first_seen": "2026-12-20T12:25:33Z",
+  "model_id": "sst-opencode-v2-6-6",
+  "source_id": "github_api"
+ },
+ {
+  "alias": "sst/opencode@v2.6.5",
+  "alias_key": "sst-opencode-v2-6-5",
+  "first_seen": "2026-12-20T12:25:33Z",
+  "model_id": "sst-opencode-v2-6-5",
+  "source_id": "github_api"
+ },
+ {
+  "alias": "sst/opencode v2.6.5",
+  "alias_key": "sst-opencode-v2-6-5",
+  "first_seen": "2026-12-20T12:25:33Z",
+  "model_id": "sst-opencode-v2-6-5",
+  "source_id": "github_api"
  }
 ]

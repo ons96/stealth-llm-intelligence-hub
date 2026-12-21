@@ -2702,5 +2702,57 @@
   "status": "active",
   "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.5",
   "weight": 0.1
+ },
+ {
+  "claim": "OpenCode Zen maps 'minimax-h3-image' to canonical id 'minimax/MiniMax-H3-Image'",
+  "confidence": "Provider publishes a canonical mapping",
+  "detail": "{\"developer\": \"minimax\", \"model\": \"minimax/MiniMax-H3-Image\"}",
+  "id": "ev_3c5d702b2b31a15e",
+  "kind": "PROVIDER_CANONICAL_ID",
+  "model_id": "minimax-minimax-h3-image",
+  "observed_at": "2026-12-21T15:31:06Z",
+  "source_id": "opencode_zen_models",
+  "status": "active",
+  "url": "https://opencode.ai/zen/v1/models",
+  "weight": 0.9
+ },
+ {
+  "claim": "OpenCode Zen maps 'minimax-h3-video' to canonical id 'minimax/MiniMax-H3'",
+  "confidence": "Provider publishes a canonical mapping",
+  "detail": "{\"developer\": \"minimax\", \"model\": \"minimax/MiniMax-H3\"}",
+  "id": "ev_48c8a60d17253069",
+  "kind": "PROVIDER_CANONICAL_ID",
+  "model_id": "minimax-minimax-h3",
+  "observed_at": "2026-12-21T15:31:06Z",
+  "source_id": "opencode_zen_models",
+  "status": "active",
+  "url": "https://opencode.ai/zen/v1/models",
+  "weight": 0.9
+ },
+ {
+  "claim": "OpenCode Zen maps 'minimax-h3-highspeed' to canonical id 'minimax/MiniMax-H3-Highspeed'",
+  "confidence": "Provider publishes a canonical mapping",
+  "detail": "{\"developer\": \"minimax\", \"model\": \"minimax/MiniMax-H3-Highspeed\"}",
+  "id": "ev_95ef6561ed9dd097",
+  "kind": "PROVIDER_CANONICAL_ID",
+  "model_id": "minimax-minimax-h3-highspeed",
+  "observed_at": "2026-12-21T15:31:06Z",
+  "source_id": "opencode_zen_models",
+  "status": "active",
+  "url": "https://opencode.ai/zen/v1/models",
+  "weight": 0.9
+ },
+ {
+  "claim": "OpenCode Zen maps 'minimax-h3-lite' to canonical id 'minimax/MiniMax-H3-Lite'",
+  "confidence": "Provider publishes a canonical mapping",
+  "detail": "{\"developer\": \"minimax\", \"model\": \"minimax/MiniMax-H3-Lite\"}",
+  "id": "ev_c82916d524a60cfc",
+  "kind": "PROVIDER_CANONICAL_ID",
+  "model_id": "minimax-minimax-h3-lite",
+  "observed_at": "2026-12-21T15:31:06Z",
+  "source_id": "opencode_zen_models",
+  "status": "active",
+  "url": "https://opencode.ai/zen/v1/models",
+  "weight": 0.9
  }
 ]

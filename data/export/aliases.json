@@ -12031,5 +12031,159 @@
   "first_seen": "2026-12-20T12:25:33Z",
   "model_id": "sst-opencode-v2-6-5",
   "source_id": "github_api"
+ },
+ {
+  "alias": "minimax/MiniMax-H3-Image",
+  "alias_key": "minimax-minimax-h3-image",
+  "first_seen": "2026-12-21T15:31:06Z",
+  "model_id": "minimax-minimax-h3-image",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "MiniMax H3 Image",
+  "alias_key": "minimax-h3-image",
+  "first_seen": "2026-12-21T15:31:06Z",
+  "model_id": "minimax-minimax-h3-image",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "minimax-h3-image",
+  "alias_key": "minimax-h3-image",
+  "first_seen": "2026-12-21T15:31:06Z",
+  "model_id": "minimax-minimax-h3-image",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "minimax-h3-video",
+  "alias_key": "minimax-h3-video",
+  "first_seen": "2026-12-21T15:31:06Z",
+  "model_id": "minimax-minimax-h3",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "minimax/MiniMax-H3",
+  "alias_key": "minimax-h3",
+  "first_seen": "2026-12-21T15:31:06Z",
+  "model_id": "minimax-minimax-h3",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "MiniMax H3",
+  "alias_key": "minimax-h3",
+  "first_seen": "2026-12-21T15:31:06Z",
+  "model_id": "minimax-minimax-h3",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "minimax/MiniMax-H3-Highspeed",
+  "alias_key": "minimax-minimax-h3-highspeed",
+  "first_seen": "2026-12-21T15:31:06Z",
+  "model_id": "minimax-minimax-h3-highspeed",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "minimax-h3-highspeed",
+  "alias_key": "minimax-h3-highspeed",
+  "first_seen": "2026-12-21T15:31:06Z",
+  "model_id": "minimax-minimax-h3-highspeed",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "MiniMax H3 Highspeed",
+  "alias_key": "minimax-h3-highspeed",
+  "first_seen": "2026-12-21T15:31:06Z",
+  "model_id": "minimax-minimax-h3-highspeed",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "MiniMax H3 Lite",
+  "alias_key": "minimax-h3-lite",
+  "first_seen": "2026-12-21T15:31:06Z",
+  "model_id": "minimax-minimax-h3-lite",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "minimax/MiniMax-H3-Lite",
+  "alias_key": "minimax-minimax-h3-lite",
+  "first_seen": "2026-12-21T15:31:06Z",
+  "model_id": "minimax-minimax-h3-lite",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "minimax-h3-lite",
+  "alias_key": "minimax-h3-lite",
+  "first_seen": "2026-12-21T15:31:06Z",
+  "model_id": "minimax-minimax-h3-lite",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "~moonshotai/kimi-pro-latest:tee",
+  "alias_key": "moonshotai-kimi-pro-latest-tee",
+  "first_seen": "2026-12-21T15:31:06Z",
+  "model_id": "moonshotai-kimi-pro-latest",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "MoonshotAI: Kimi Pro Latest (TEE)",
+  "alias_key": "moonshotai-kimi-pro-latest-tee",
+  "first_seen": "2026-12-21T15:31:06Z",
+  "model_id": "moonshotai-kimi-pro-latest",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "Thinking Machines: Inkling 2 Small (TEE)",
+  "alias_key": "thinking-machines-inkling-2-small-tee",
+  "first_seen": "2026-12-21T15:31:06Z",
+  "model_id": "thinkingmachines-inkling-2-small",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "thinkingmachines/inkling-2-small:tee",
+  "alias_key": "thinkingmachines-inkling-2-small-tee",
+  "first_seen": "2026-12-21T15:31:06Z",
+  "model_id": "thinkingmachines-inkling-2-small",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "MoonshotAI: Kimi K3.1 Pro (TEE)",
+  "alias_key": "moonshotai-kimi-k3-1-pro-tee",
+  "first_seen": "2026-12-21T15:31:06Z",
+  "model_id": "moonshotai-kimi-k3-1-pro",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "moonshotai/kimi-k3.1-pro:tee",
+  "alias_key": "kimi-k3-1-pro-tee",
+  "first_seen": "2026-12-21T15:31:06Z",
+  "model_id": "moonshotai-kimi-k3-1-pro",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "Z.ai: GLM Latest (TEE)",
+  "alias_key": "z-ai-glm-latest-tee",
+  "first_seen": "2026-12-21T15:31:06Z",
+  "model_id": "z-ai-glm-latest",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "~z-ai/glm-latest:tee",
+  "alias_key": "z-ai-glm-latest-tee",
+  "first_seen": "2026-12-21T15:31:06Z",
+  "model_id": "z-ai-glm-latest",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "Z.ai: GLM 5.3 (TEE)",
+  "alias_key": "z-ai-glm-5-3-tee",
+  "first_seen": "2026-12-21T15:31:06Z",
+  "model_id": "z-ai-glm-5-3-20260816",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "z-ai/glm-5.3:tee",
+  "alias_key": "z-ai-glm-5-3-tee",
+  "first_seen": "2026-12-21T15:31:06Z",
+  "model_id": "z-ai-glm-5-3-20260816",
+  "source_id": "openrouter_models"
  }
 ]

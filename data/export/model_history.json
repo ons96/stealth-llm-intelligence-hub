@@ -21364,5 +21364,1031 @@
   "new_value": "0.4",
   "old_value": "0.0",
   "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:39Z",
+  "field": "deployment.openrouter.free",
+  "id": 2375,
+  "model_id": "google-gemma-4-31b-it",
+  "new_value": "1",
+  "old_value": "0",
+  "source_id": "llmroster_readme"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:39Z",
+  "field": "deployment.openrouter.context_limit",
+  "id": 2376,
+  "model_id": "google-gemma-4-31b-it",
+  "new_value": "262000",
+  "old_value": "262144",
+  "source_id": "llmroster_readme"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:39Z",
+  "field": "deployment.openrouter.price_in_per_mtok",
+  "id": 2377,
+  "model_id": "google-gemma-4-31b-it",
+  "new_value": "0.0",
+  "old_value": "0.2",
+  "source_id": "llmroster_readme"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:39Z",
+  "field": "deployment.openrouter.price_out_per_mtok",
+  "id": 2378,
+  "model_id": "google-gemma-4-31b-it",
+  "new_value": "0.0",
+  "old_value": "0.4",
+  "source_id": "llmroster_readme"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:39Z",
+  "field": "deployment.openrouter.free",
+  "id": 2379,
+  "model_id": "nvidia-nemotron-3-ultra-550b-a55b",
+  "new_value": "1",
+  "old_value": "0",
+  "source_id": "llmroster_readme"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:39Z",
+  "field": "deployment.openrouter.context_limit",
+  "id": 2380,
+  "model_id": "nvidia-nemotron-3-ultra-550b-a55b",
+  "new_value": "1000000",
+  "old_value": "262144",
+  "source_id": "llmroster_readme"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:39Z",
+  "field": "deployment.openrouter.price_in_per_mtok",
+  "id": 2381,
+  "model_id": "nvidia-nemotron-3-ultra-550b-a55b",
+  "new_value": "0.0",
+  "old_value": "0.3",
+  "source_id": "llmroster_readme"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:39Z",
+  "field": "deployment.openrouter.price_out_per_mtok",
+  "id": 2382,
+  "model_id": "nvidia-nemotron-3-ultra-550b-a55b",
+  "new_value": "0.0",
+  "old_value": "1.2",
+  "source_id": "llmroster_readme"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:39Z",
+  "field": "deployment.openrouter.free",
+  "id": 2383,
+  "model_id": "z-ai-glm-5-3-20260816",
+  "new_value": "1",
+  "old_value": "0",
+  "source_id": "llmroster_readme"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:39Z",
+  "field": "deployment.openrouter.context_limit",
+  "id": 2384,
+  "model_id": "z-ai-glm-5-3-20260816",
+  "new_value": "1048000",
+  "old_value": "1048576",
+  "source_id": "llmroster_readme"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:39Z",
+  "field": "deployment.openrouter.price_in_per_mtok",
+  "id": 2385,
+  "model_id": "z-ai-glm-5-3-20260816",
+  "new_value": "0.0",
+  "old_value": "0.0774",
+  "source_id": "llmroster_readme"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:39Z",
+  "field": "deployment.openrouter.price_out_per_mtok",
+  "id": 2386,
+  "model_id": "z-ai-glm-5-3-20260816",
+  "new_value": "0.0",
+  "old_value": "1.554",
+  "source_id": "llmroster_readme"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:39Z",
+  "field": "deployment.openrouter.free",
+  "id": 2387,
+  "model_id": "google-gemma-4-26b-a4b-it",
+  "new_value": "1",
+  "old_value": "0",
+  "source_id": "llmroster_readme"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:39Z",
+  "field": "deployment.openrouter.context_limit",
+  "id": 2388,
+  "model_id": "google-gemma-4-26b-a4b-it",
+  "new_value": "262000",
+  "old_value": "262144",
+  "source_id": "llmroster_readme"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:39Z",
+  "field": "deployment.openrouter.price_in_per_mtok",
+  "id": 2389,
+  "model_id": "google-gemma-4-26b-a4b-it",
+  "new_value": "0.0",
+  "old_value": "0.075",
+  "source_id": "llmroster_readme"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:39Z",
+  "field": "deployment.openrouter.price_out_per_mtok",
+  "id": 2390,
+  "model_id": "google-gemma-4-26b-a4b-it",
+  "new_value": "0.0",
+  "old_value": "0.225",
+  "source_id": "llmroster_readme"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:39Z",
+  "field": "deployment.openrouter.free",
+  "id": 2391,
+  "model_id": "nvidia-nemotron-3-5-super-vl",
+  "new_value": "1",
+  "old_value": "0",
+  "source_id": "llmroster_readme"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:39Z",
+  "field": "deployment.openrouter.context_limit",
+  "id": 2392,
+  "model_id": "nvidia-nemotron-3-5-super-vl",
+  "new_value": "1000000",
+  "old_value": "1048576",
+  "source_id": "llmroster_readme"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:39Z",
+  "field": "deployment.openrouter.price_in_per_mtok",
+  "id": 2393,
+  "model_id": "nvidia-nemotron-3-5-super-vl",
+  "new_value": "0.0",
+  "old_value": "0.15",
+  "source_id": "llmroster_readme"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:39Z",
+  "field": "deployment.openrouter.price_out_per_mtok",
+  "id": 2394,
+  "model_id": "nvidia-nemotron-3-5-super-vl",
+  "new_value": "0.0",
+  "old_value": "0.47",
+  "source_id": "llmroster_readme"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:39Z",
+  "field": "deployment.openrouter.free",
+  "id": 2395,
+  "model_id": "liquid-lfm-3-1-7b",
+  "new_value": "1",
+  "old_value": "0",
+  "source_id": "llmroster_readme"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:39Z",
+  "field": "deployment.openrouter.context_limit",
+  "id": 2396,
+  "model_id": "liquid-lfm-3-1-7b",
+  "new_value": "262000",
+  "old_value": "262144",
+  "source_id": "llmroster_readme"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:39Z",
+  "field": "deployment.openrouter.price_in_per_mtok",
+  "id": 2397,
+  "model_id": "liquid-lfm-3-1-7b",
+  "new_value": "0.0",
+  "old_value": "0.08",
+  "source_id": "llmroster_readme"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:39Z",
+  "field": "deployment.openrouter.price_out_per_mtok",
+  "id": 2398,
+  "model_id": "liquid-lfm-3-1-7b",
+  "new_value": "0.0",
+  "old_value": "0.2",
+  "source_id": "llmroster_readme"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:39Z",
+  "field": "deployment.openrouter.free",
+  "id": 2399,
+  "model_id": "nvidia-nemotron-3-5-lightning",
+  "new_value": "1",
+  "old_value": "0",
+  "source_id": "llmroster_readme"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:39Z",
+  "field": "deployment.openrouter.context_limit",
+  "id": 2400,
+  "model_id": "nvidia-nemotron-3-5-lightning",
+  "new_value": "1000000",
+  "old_value": "262144",
+  "source_id": "llmroster_readme"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:39Z",
+  "field": "deployment.openrouter.price_in_per_mtok",
+  "id": 2401,
+  "model_id": "nvidia-nemotron-3-5-lightning",
+  "new_value": "0.0",
+  "old_value": "0.025",
+  "source_id": "llmroster_readme"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:39Z",
+  "field": "deployment.openrouter.price_out_per_mtok",
+  "id": 2402,
+  "model_id": "nvidia-nemotron-3-5-lightning",
+  "new_value": "0.0",
+  "old_value": "0.1",
+  "source_id": "llmroster_readme"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:39Z",
+  "field": "deployment.openrouter.free",
+  "id": 2403,
+  "model_id": "prime-intellect-intellect-4-20261218",
+  "new_value": "1",
+  "old_value": "0",
+  "source_id": "llmroster_readme"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:39Z",
+  "field": "deployment.openrouter.context_limit",
+  "id": 2404,
+  "model_id": "prime-intellect-intellect-4-20261218",
+  "new_value": "1048000",
+  "old_value": "1048576",
+  "source_id": "llmroster_readme"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:39Z",
+  "field": "deployment.openrouter.price_in_per_mtok",
+  "id": 2405,
+  "model_id": "prime-intellect-intellect-4-20261218",
+  "new_value": "0.0",
+  "old_value": "0.1",
+  "source_id": "llmroster_readme"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:39Z",
+  "field": "deployment.openrouter.price_out_per_mtok",
+  "id": 2406,
+  "model_id": "prime-intellect-intellect-4-20261218",
+  "new_value": "0.0",
+  "old_value": "0.4",
+  "source_id": "llmroster_readme"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:39Z",
+  "field": "deployment.openrouter.free",
+  "id": 2407,
+  "model_id": "z-ai-glm-latest",
+  "new_value": "1",
+  "old_value": "0",
+  "source_id": "llmroster_readme"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:39Z",
+  "field": "deployment.openrouter.context_limit",
+  "id": 2408,
+  "model_id": "z-ai-glm-latest",
+  "new_value": "1048000",
+  "old_value": "1048576",
+  "source_id": "llmroster_readme"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:39Z",
+  "field": "deployment.openrouter.price_in_per_mtok",
+  "id": 2409,
+  "model_id": "z-ai-glm-latest",
+  "new_value": "0.0",
+  "old_value": "1.4",
+  "source_id": "llmroster_readme"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:39Z",
+  "field": "deployment.openrouter.price_out_per_mtok",
+  "id": 2410,
+  "model_id": "z-ai-glm-latest",
+  "new_value": "0.0",
+  "old_value": "4.4",
+  "source_id": "llmroster_readme"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:39Z",
+  "field": "deployment.openrouter.availability",
+  "id": 2411,
+  "model_id": "none",
+  "new_value": "available",
+  "old_value": "removed",
+  "source_id": "llmroster_feed"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:39Z",
+  "field": "deployment.openrouter.availability",
+  "id": 2412,
+  "model_id": "meta-muse-ember-1",
+  "new_value": "available",
+  "old_value": "removed",
+  "source_id": "llmroster_feed"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:39Z",
+  "field": "deployment.openrouter.availability",
+  "id": 2413,
+  "model_id": "stealth-tinsel-alpha",
+  "new_value": "available",
+  "old_value": "removed",
+  "source_id": "llmroster_feed"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:39Z",
+  "field": "deployment.openrouter.availability",
+  "id": 2414,
+  "model_id": "particle-ai-particle-1",
+  "new_value": "available",
+  "old_value": "removed",
+  "source_id": "llmroster_feed"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:39Z",
+  "field": "deployment.openrouter.availability",
+  "id": 2415,
+  "model_id": "recursive-flint-v1",
+  "new_value": "available",
+  "old_value": "removed",
+  "source_id": "llmroster_feed"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:39Z",
+  "field": "deployment.openrouter.availability",
+  "id": 2416,
+  "model_id": "dots-studio-dots-3-note-preview",
+  "new_value": "available",
+  "old_value": "removed",
+  "source_id": "llmroster_feed"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:39Z",
+  "field": "deployment.openrouter.availability",
+  "id": 2417,
+  "model_id": "qwen-qwen4-max",
+  "new_value": "available",
+  "old_value": "removed",
+  "source_id": "llmroster_feed"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:39Z",
+  "field": "deployment.openrouter.availability",
+  "id": 2418,
+  "model_id": "tencent-hy4-flash",
+  "new_value": "available",
+  "old_value": "removed",
+  "source_id": "llmroster_feed"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:39Z",
+  "field": "deployment.openrouter.availability",
+  "id": 2419,
+  "model_id": "inclusionai-ling-3",
+  "new_value": "available",
+  "old_value": "removed",
+  "source_id": "llmroster_feed"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:39Z",
+  "field": "deployment.openrouter.availability",
+  "id": 2420,
+  "model_id": "particle-ai-particle-1",
+  "new_value": "available",
+  "old_value": "removed",
+  "source_id": "llmroster_feed"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.opencode_zen.context_limit",
+  "id": 2421,
+  "model_id": "xai-grok-tts",
+  "new_value": "60000",
+  "old_value": "15000",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.opencode_zen.output_limit",
+  "id": 2422,
+  "model_id": "xai-grok-tts",
+  "new_value": "0",
+  "old_value": "15000",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.free",
+  "id": 2423,
+  "model_id": "prime-intellect-intellect-4-20261218",
+  "new_value": "0",
+  "old_value": "1",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.context_limit",
+  "id": 2424,
+  "model_id": "prime-intellect-intellect-4-20261218",
+  "new_value": "1048576",
+  "old_value": "1048000",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.price_in_per_mtok",
+  "id": 2425,
+  "model_id": "prime-intellect-intellect-4-20261218",
+  "new_value": "0.1",
+  "old_value": "0.0",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.price_out_per_mtok",
+  "id": 2426,
+  "model_id": "prime-intellect-intellect-4-20261218",
+  "new_value": "0.4",
+  "old_value": "0.0",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.price_out_per_mtok",
+  "id": 2427,
+  "model_id": "deepseek-deepseek-v4-1-flash-1214",
+  "new_value": "0.46",
+  "old_value": "0.6",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.price_out_per_mtok",
+  "id": 2428,
+  "model_id": "deepseek-deepseek-v4-1-flash-1214",
+  "new_value": "0.194",
+  "old_value": "0.196",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.output_limit",
+  "id": 2429,
+  "model_id": "minimax-minimax-m4-20261203",
+  "new_value": "943718",
+  "old_value": "524288",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.price_in_per_mtok",
+  "id": 2430,
+  "model_id": "amazon-ergo-1-0-20261201",
+  "new_value": "0.439",
+  "old_value": "0.5",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.price_out_per_mtok",
+  "id": 2431,
+  "model_id": "amazon-ergo-1-0-20261201",
+  "new_value": "1.327",
+  "old_value": "1.5",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.availability",
+  "id": 2432,
+  "model_id": "thinkingmachines-inkling-2-small",
+  "new_value": "available",
+  "old_value": "removed",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.free",
+  "id": 2433,
+  "model_id": "liquid-lfm-3-1-7b",
+  "new_value": "0",
+  "old_value": "1",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.context_limit",
+  "id": 2434,
+  "model_id": "liquid-lfm-3-1-7b",
+  "new_value": "262144",
+  "old_value": "262000",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.price_in_per_mtok",
+  "id": 2435,
+  "model_id": "liquid-lfm-3-1-7b",
+  "new_value": "0.08",
+  "old_value": "0.0",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.price_out_per_mtok",
+  "id": 2436,
+  "model_id": "liquid-lfm-3-1-7b",
+  "new_value": "0.2",
+  "old_value": "0.0",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.price_in_per_mtok",
+  "id": 2437,
+  "model_id": "minimax-minimax-m3-1-flash-20261019",
+  "new_value": "0.15",
+  "old_value": "0.075",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.price_out_per_mtok",
+  "id": 2438,
+  "model_id": "minimax-minimax-m3-1-flash-20261019",
+  "new_value": "0.6",
+  "old_value": "0.3",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.free",
+  "id": 2439,
+  "model_id": "nvidia-nemotron-3-5-super-vl",
+  "new_value": "0",
+  "old_value": "1",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.context_limit",
+  "id": 2440,
+  "model_id": "nvidia-nemotron-3-5-super-vl",
+  "new_value": "1048576",
+  "old_value": "1000000",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.price_in_per_mtok",
+  "id": 2441,
+  "model_id": "nvidia-nemotron-3-5-super-vl",
+  "new_value": "0.15",
+  "old_value": "0.0",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.price_out_per_mtok",
+  "id": 2442,
+  "model_id": "nvidia-nemotron-3-5-super-vl",
+  "new_value": "0.47",
+  "old_value": "0.0",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.price_out_per_mtok",
+  "id": 2443,
+  "model_id": "deepseek-deepseek-flash-latest",
+  "new_value": "0.46",
+  "old_value": "0.6",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.price_in_per_mtok",
+  "id": 2444,
+  "model_id": "z-ai-glm-flash-latest",
+  "new_value": "0.11",
+  "old_value": "0.042",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.price_out_per_mtok",
+  "id": 2445,
+  "model_id": "z-ai-glm-flash-latest",
+  "new_value": "0.6",
+  "old_value": "0.184",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.price_in_per_mtok",
+  "id": 2446,
+  "model_id": "z-ai-glm-5-3-flash-20260826",
+  "new_value": "0.11",
+  "old_value": "0.042",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.price_out_per_mtok",
+  "id": 2447,
+  "model_id": "z-ai-glm-5-3-flash-20260826",
+  "new_value": "0.6",
+  "old_value": "0.184",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.free",
+  "id": 2448,
+  "model_id": "z-ai-glm-latest",
+  "new_value": "0",
+  "old_value": "1",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.context_limit",
+  "id": 2449,
+  "model_id": "z-ai-glm-latest",
+  "new_value": "1048576",
+  "old_value": "1048000",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.price_in_per_mtok",
+  "id": 2450,
+  "model_id": "z-ai-glm-latest",
+  "new_value": "1.4",
+  "old_value": "0.0",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.price_out_per_mtok",
+  "id": 2451,
+  "model_id": "z-ai-glm-latest",
+  "new_value": "4.4",
+  "old_value": "0.0",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.free",
+  "id": 2452,
+  "model_id": "z-ai-glm-5-3-20260816",
+  "new_value": "0",
+  "old_value": "1",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.context_limit",
+  "id": 2453,
+  "model_id": "z-ai-glm-5-3-20260816",
+  "new_value": "1048576",
+  "old_value": "1048000",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.price_in_per_mtok",
+  "id": 2454,
+  "model_id": "z-ai-glm-5-3-20260816",
+  "new_value": "0.0774",
+  "old_value": "0.0",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.price_out_per_mtok",
+  "id": 2455,
+  "model_id": "z-ai-glm-5-3-20260816",
+  "new_value": "1.554",
+  "old_value": "0.0",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.free",
+  "id": 2456,
+  "model_id": "nvidia-nemotron-3-5-lightning",
+  "new_value": "0",
+  "old_value": "1",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.context_limit",
+  "id": 2457,
+  "model_id": "nvidia-nemotron-3-5-lightning",
+  "new_value": "262144",
+  "old_value": "1000000",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.price_in_per_mtok",
+  "id": 2458,
+  "model_id": "nvidia-nemotron-3-5-lightning",
+  "new_value": "0.025",
+  "old_value": "0.0",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.price_out_per_mtok",
+  "id": 2459,
+  "model_id": "nvidia-nemotron-3-5-lightning",
+  "new_value": "0.1",
+  "old_value": "0.0",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.free",
+  "id": 2460,
+  "model_id": "nvidia-nemotron-3-ultra-550b-a55b",
+  "new_value": "0",
+  "old_value": "1",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.context_limit",
+  "id": 2461,
+  "model_id": "nvidia-nemotron-3-ultra-550b-a55b",
+  "new_value": "262144",
+  "old_value": "1000000",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.price_in_per_mtok",
+  "id": 2462,
+  "model_id": "nvidia-nemotron-3-ultra-550b-a55b",
+  "new_value": "0.3",
+  "old_value": "0.0",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.price_out_per_mtok",
+  "id": 2463,
+  "model_id": "nvidia-nemotron-3-ultra-550b-a55b",
+  "new_value": "1.2",
+  "old_value": "0.0",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.price_in_per_mtok",
+  "id": 2464,
+  "model_id": "qwen-qwen3-6-35b-a3b-20260415",
+  "new_value": "0.12",
+  "old_value": "0.117",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.price_out_per_mtok",
+  "id": 2465,
+  "model_id": "qwen-qwen3-6-35b-a3b-20260415",
+  "new_value": "0.9",
+  "old_value": "0.878",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.price_in_per_mtok",
+  "id": 2466,
+  "model_id": "deepseek-deepseek-v4-pro",
+  "new_value": "0.888188",
+  "old_value": "0.87725",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.free",
+  "id": 2467,
+  "model_id": "google-gemma-4-26b-a4b-it",
+  "new_value": "0",
+  "old_value": "1",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.context_limit",
+  "id": 2468,
+  "model_id": "google-gemma-4-26b-a4b-it",
+  "new_value": "262144",
+  "old_value": "262000",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.price_in_per_mtok",
+  "id": 2469,
+  "model_id": "google-gemma-4-26b-a4b-it",
+  "new_value": "0.075",
+  "old_value": "0.0",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.price_out_per_mtok",
+  "id": 2470,
+  "model_id": "google-gemma-4-26b-a4b-it",
+  "new_value": "0.225",
+  "old_value": "0.0",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.free",
+  "id": 2471,
+  "model_id": "google-gemma-4-31b-it",
+  "new_value": "0",
+  "old_value": "1",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.context_limit",
+  "id": 2472,
+  "model_id": "google-gemma-4-31b-it",
+  "new_value": "262144",
+  "old_value": "262000",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.price_in_per_mtok",
+  "id": 2473,
+  "model_id": "google-gemma-4-31b-it",
+  "new_value": "0.2",
+  "old_value": "0.0",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.price_out_per_mtok",
+  "id": 2474,
+  "model_id": "google-gemma-4-31b-it",
+  "new_value": "0.4",
+  "old_value": "0.0",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.price_in_per_mtok",
+  "id": 2475,
+  "model_id": "openai-gpt-oss-120b",
+  "new_value": "0.09",
+  "old_value": "0.037",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.price_out_per_mtok",
+  "id": 2476,
+  "model_id": "openai-gpt-oss-120b",
+  "new_value": "0.36",
+  "old_value": "0.17",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.price_in_per_mtok",
+  "id": 2477,
+  "model_id": "venice-uncensored",
+  "new_value": "0.1",
+  "old_value": "0.2",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.price_out_per_mtok",
+  "id": 2478,
+  "model_id": "venice-uncensored",
+  "new_value": "0.45",
+  "old_value": "0.9",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.output_limit",
+  "id": 2479,
+  "model_id": "google-gemma-3-4b-it",
+  "new_value": "117964",
+  "old_value": "16384",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.price_in_per_mtok",
+  "id": 2480,
+  "model_id": "google-gemma-3-4b-it",
+  "new_value": "0.04",
+  "old_value": "0.05",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:40Z",
+  "field": "deployment.openrouter.price_out_per_mtok",
+  "id": 2481,
+  "model_id": "google-gemma-3-4b-it",
+  "new_value": "0.05",
+  "old_value": "0.1",
+  "source_id": "openrouter_models"
+ },
+ {
+  "changed_at": "2026-12-22T14:08:45Z",
+  "field": "identity_score",
+  "id": 2482,
+  "model_id": "anthropic-claude-opus-5-6",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-22T14:08:45Z",
+  "field": "identity_confidence",
+  "id": 2483,
+  "model_id": "anthropic-claude-opus-5-6",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-22T14:08:45Z",
+  "field": "identity_score",
+  "id": 2484,
+  "model_id": "anthropic-claude-sonnet-5-6",
+  "new_value": "0.9",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-22T14:08:45Z",
+  "field": "identity_confidence",
+  "id": 2485,
+  "model_id": "anthropic-claude-sonnet-5-6",
+  "new_value": "HIGH CONFIDENCE",
+  "old_value": "UNKNOWN",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-22T14:08:45Z",
+  "field": "identity_score",
+  "id": 2486,
+  "model_id": "sst-opencode-cli-rs-v0-1-0-preview-7",
+  "new_value": "0.1",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-22T14:08:45Z",
+  "field": "identity_score",
+  "id": 2487,
+  "model_id": "sst-opencode-cli-rs-v0-1-0-preview-8",
+  "new_value": "0.1",
+  "old_value": "0.0",
+  "source_id": null
+ },
+ {
+  "changed_at": "2026-12-22T14:08:45Z",
+  "field": "identity_score",
+  "id": 2488,
+  "model_id": "sst-opencode-v2-6-7",
+  "new_value": "0.1",
+  "old_value": "0.0",
+  "source_id": null
  }
 ]

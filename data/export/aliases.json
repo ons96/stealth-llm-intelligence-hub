@@ -12395,5 +12395,40 @@
   "first_seen": "2026-12-23T13:54:13Z",
   "model_id": "google-gemini-nano-banana-3-20261208",
   "source_id": "openrouter_models"
+ },
+ {
+  "alias": "Hy4.1 flash Free",
+  "alias_key": "hy4-1-flash",
+  "first_seen": "2026-12-24T13:58:14Z",
+  "model_id": "tencent-hy4-flash",
+  "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "Tencent: Hy4.1 flash",
+  "alias_key": "tencent-hy4-1-flash",
+  "first_seen": "2026-12-24T13:58:14Z",
+  "model_id": "tencent-hy4-1-flash-20261224",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "tencent/hy4.1-flash-20261224",
+  "alias_key": "hy4-1-flash-20261224",
+  "first_seen": "2026-12-24T13:58:14Z",
+  "model_id": "tencent-hy4-1-flash-20261224",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "tencent/hy4.1-flash",
+  "alias_key": "hy4-1-flash",
+  "first_seen": "2026-12-24T13:58:14Z",
+  "model_id": "tencent-hy4-1-flash-20261224",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "ScaleDown: Toolcall Fast",
+  "alias_key": "scaledown-toolcall-fast",
+  "first_seen": "2026-12-24T13:58:14Z",
+  "model_id": "scaledown-toolcall-fast-20261215",
+  "source_id": "openrouter_models"
  }
 ]

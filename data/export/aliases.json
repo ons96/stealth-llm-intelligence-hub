@@ -12430,5 +12430,19 @@
   "first_seen": "2026-12-24T13:58:14Z",
   "model_id": "scaledown-toolcall-fast-20261215",
   "source_id": "openrouter_models"
+ },
+ {
+  "alias": "sst/opencode@cli-rs-v0.1.0-preview.9",
+  "alias_key": "opencode-cli-rs-v0-1-0-preview-9",
+  "first_seen": "2026-12-25T13:54:20Z",
+  "model_id": "sst-opencode-cli-rs-v0-1-0-preview-9",
+  "source_id": "github_api"
+ },
+ {
+  "alias": "sst/opencode cli-rs-v0.1.0-preview.9",
+  "alias_key": "opencode-cli-rs-v0-1-0-preview-9",
+  "first_seen": "2026-12-25T13:54:20Z",
+  "model_id": "sst-opencode-cli-rs-v0-1-0-preview-9",
+  "source_id": "github_api"
  }
 ]

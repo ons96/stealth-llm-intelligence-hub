@@ -12444,5 +12444,54 @@
   "first_seen": "2026-12-25T13:54:20Z",
   "model_id": "sst-opencode-cli-rs-v0-1-0-preview-9",
   "source_id": "github_api"
+ },
+ {
+  "alias": "MoonshotAI: Kimi K3.2 Flash",
+  "alias_key": "moonshotai-kimi-k3-2-flash",
+  "first_seen": "2026-12-26T13:13:01Z",
+  "model_id": "moonshotai-kimi-k3-2-flash-20261221",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "moonshotai/kimi-k3.2-flash",
+  "alias_key": "moonshotai-kimi-k3-2-flash",
+  "first_seen": "2026-12-26T13:13:01Z",
+  "model_id": "moonshotai-kimi-k3-2-flash-20261221",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "moonshotai/kimi-k3.2-flash-20261221",
+  "alias_key": "moonshotai-kimi-k3-2-flash-20261221",
+  "first_seen": "2026-12-26T13:13:01Z",
+  "model_id": "moonshotai-kimi-k3-2-flash-20261221",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "tencent/hy4.1-flash:tee",
+  "alias_key": "hy4-1-flash-tee",
+  "first_seen": "2026-12-26T13:13:01Z",
+  "model_id": "tencent-hy4-1-flash-20261224",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "Tencent: Hy4.1 flash (TEE)",
+  "alias_key": "tencent-hy4-1-flash-tee",
+  "first_seen": "2026-12-26T13:13:01Z",
+  "model_id": "tencent-hy4-1-flash-20261224",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "sst/opencode@cli-rs-v0.1.0-preview.10",
+  "alias_key": "sst-opencode-cli-rs-v0-1-0-preview-10",
+  "first_seen": "2026-12-26T13:13:05Z",
+  "model_id": "sst-opencode-cli-rs-v0-1-0-preview-10",
+  "source_id": "github_api"
+ },
+ {
+  "alias": "sst/opencode cli-rs-v0.1.0-preview.10",
+  "alias_key": "sst-opencode-cli-rs-v0-1-0-preview-10",
+  "first_seen": "2026-12-26T13:13:05Z",
+  "model_id": "sst-opencode-cli-rs-v0-1-0-preview-10",
+  "source_id": "github_api"
  }
 ]

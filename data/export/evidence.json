@@ -2845,5 +2845,31 @@
   "status": "active",
   "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.10",
   "weight": 0.1
+ },
+ {
+  "claim": "LLMs.free lists cloudflare_workers_ai as a verified free API provider",
+  "confidence": "Free-tier listing (availability, not identity)",
+  "detail": "{}",
+  "id": "ev_e88456950f1d4f02",
+  "kind": "FREE_TIER_CORROBORATION",
+  "model_id": "cf-google-gemma-4-26b-a4b-it",
+  "observed_at": "2026-12-27T13:25:10Z",
+  "source_id": "llms_free",
+  "status": "active",
+  "url": "https://llms.free/",
+  "weight": 0.0
+ },
+ {
+  "claim": "LLMs.free lists rpm as a verified free API provider",
+  "confidence": "Free-tier listing (availability, not identity)",
+  "detail": "{}",
+  "id": "ev_487f234844eab574",
+  "kind": "FREE_TIER_CORROBORATION",
+  "model_id": "100",
+  "observed_at": "2026-12-27T13:25:10Z",
+  "source_id": "llms_free",
+  "status": "active",
+  "url": "https://llms.free/",
+  "weight": 0.0
  }
 ]

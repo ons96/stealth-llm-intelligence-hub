@@ -12493,5 +12493,117 @@
   "first_seen": "2026-12-26T13:13:05Z",
   "model_id": "sst-opencode-cli-rs-v0-1-0-preview-10",
   "source_id": "github_api"
+ },
+ {
+  "alias": "@cf/google/gemma-4-26b-a4b-it",
+  "alias_key": "gemma-4-26b-a4b-it",
+  "first_seen": "2026-12-27T13:25:10Z",
+  "model_id": "cf-google-gemma-4-26b-a4b-it",
+  "source_id": "llms_free"
+ },
+ {
+  "alias": "100",
+  "alias_key": "100",
+  "first_seen": "2026-12-27T13:25:10Z",
+  "model_id": "100",
+  "source_id": "llms_free"
+ },
+ {
+  "alias": "meta/muse-glimmer-1.5:tee",
+  "alias_key": "meta-muse-glimmer-1-5-tee",
+  "first_seen": "2026-12-27T13:25:10Z",
+  "model_id": "meta-muse-glimmer-1-5-20261218",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "Meta: Muse Glimmer 1.5 (TEE)",
+  "alias_key": "meta-muse-glimmer-1-5-tee",
+  "first_seen": "2026-12-27T13:25:10Z",
+  "model_id": "meta-muse-glimmer-1-5-20261218",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "qwen/qwen3-coder-next:tee",
+  "alias_key": "qwen-qwen3-coder-next-tee",
+  "first_seen": "2026-12-27T13:25:10Z",
+  "model_id": "qwen-qwen3-coder-next-2025-02-03",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "Qwen: Qwen3 Coder Next (TEE)",
+  "alias_key": "qwen-qwen3-coder-next-tee",
+  "first_seen": "2026-12-27T13:25:10Z",
+  "model_id": "qwen-qwen3-coder-next-2025-02-03",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "DeepSeek: DeepSeek V3.2 (TEE)",
+  "alias_key": "deepseek-deepseek-v3-2-tee",
+  "first_seen": "2026-12-27T13:25:10Z",
+  "model_id": "deepseek-deepseek-v3-2-20251201",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "deepseek/deepseek-v3.2:tee",
+  "alias_key": "deepseek-deepseek-v3-2-tee",
+  "first_seen": "2026-12-27T13:25:10Z",
+  "model_id": "deepseek-deepseek-v3-2-20251201",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "Qwen: Qwen3 VL 30B A3B Instruct (TEE)",
+  "alias_key": "qwen-qwen3-vl-30b-a3b-instruct-tee",
+  "first_seen": "2026-12-27T13:25:10Z",
+  "model_id": "qwen-qwen3-vl-30b-a3b-instruct",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "qwen/qwen3-vl-30b-a3b-instruct:tee",
+  "alias_key": "qwen-qwen3-vl-30b-a3b-instruct-tee",
+  "first_seen": "2026-12-27T13:25:10Z",
+  "model_id": "qwen-qwen3-vl-30b-a3b-instruct",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "OpenAI: gpt-oss-120b (TEE)",
+  "alias_key": "openai-gpt-oss-120b-tee",
+  "first_seen": "2026-12-27T13:25:10Z",
+  "model_id": "openai-gpt-oss-120b",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "openai/gpt-oss-120b:tee",
+  "alias_key": "openai-gpt-oss-120b-tee",
+  "first_seen": "2026-12-27T13:25:10Z",
+  "model_id": "openai-gpt-oss-120b",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "qwen/qwen3-30b-a3b-instruct-2507:tee",
+  "alias_key": "qwen-qwen3-30b-a3b-instruct-2507-tee",
+  "first_seen": "2026-12-27T13:25:10Z",
+  "model_id": "qwen-qwen3-30b-a3b-instruct-2507",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "Qwen: Qwen3 30B A3B Instruct 2507 (TEE)",
+  "alias_key": "qwen-qwen3-30b-a3b-instruct-2507-tee",
+  "first_seen": "2026-12-27T13:25:10Z",
+  "model_id": "qwen-qwen3-30b-a3b-instruct-2507",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "mistralai/mistral-nemo:tee",
+  "alias_key": "mistral-nemo-tee",
+  "first_seen": "2026-12-27T13:25:10Z",
+  "model_id": "mistralai-mistral-nemo",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "Mistral: Mistral Nemo (TEE)",
+  "alias_key": "mistral-mistral-nemo-tee",
+  "first_seen": "2026-12-27T13:25:10Z",
+  "model_id": "mistralai-mistral-nemo",
+  "source_id": "openrouter_models"
  }
 ]

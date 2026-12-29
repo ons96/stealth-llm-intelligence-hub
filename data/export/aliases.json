@@ -12605,5 +12605,19 @@
   "first_seen": "2026-12-27T13:25:10Z",
   "model_id": "mistralai-mistral-nemo",
   "source_id": "openrouter_models"
+ },
+ {
+  "alias": "sst/opencode@v2.7.0",
+  "alias_key": "sst-opencode-v2-7-0",
+  "first_seen": "2026-12-29T15:05:45Z",
+  "model_id": "sst-opencode-v2-7-0",
+  "source_id": "github_api"
+ },
+ {
+  "alias": "sst/opencode v2.7.0",
+  "alias_key": "sst-opencode-v2-7-0",
+  "first_seen": "2026-12-29T15:05:45Z",
+  "model_id": "sst-opencode-v2-7-0",
+  "source_id": "github_api"
  }
 ]

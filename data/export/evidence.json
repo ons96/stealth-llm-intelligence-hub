@@ -2871,5 +2871,18 @@
   "status": "active",
   "url": "https://llms.free/",
   "weight": 0.0
+ },
+ {
+  "claim": "sst/opencode released v2.7.0",
+  "confidence": "Timing coincidence with a launch",
+  "detail": "{\"tag\": \"v2.7.0\"}",
+  "id": "ev_36bc7d1d111017c5",
+  "kind": "CIRCUMSTANTIAL_TIMING",
+  "model_id": "sst-opencode-v2-7-0",
+  "observed_at": "2026-12-29T15:05:45Z",
+  "source_id": "github_api",
+  "status": "active",
+  "url": "https://github.com/anomalyco/opencode/releases/tag/v2.7.0",
+  "weight": 0.1
  }
 ]

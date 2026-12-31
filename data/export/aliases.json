@@ -12633,5 +12633,19 @@
   "first_seen": "2026-12-30T14:25:21Z",
   "model_id": "crux-alpha",
   "source_id": "opencode_zen_models"
+ },
+ {
+  "alias": "sst/opencode@cli-rs-v0.1.0-preview.11",
+  "alias_key": "sst-opencode-cli-rs-v0-1-0-preview-11",
+  "first_seen": "2026-12-31T14:37:31Z",
+  "model_id": "sst-opencode-cli-rs-v0-1-0-preview-11",
+  "source_id": "github_api"
+ },
+ {
+  "alias": "sst/opencode cli-rs-v0.1.0-preview.11",
+  "alias_key": "sst-opencode-cli-rs-v0-1-0-preview-11",
+  "first_seen": "2026-12-31T14:37:31Z",
+  "model_id": "sst-opencode-cli-rs-v0-1-0-preview-11",
+  "source_id": "github_api"
  }
 ]

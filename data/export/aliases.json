@@ -12647,5 +12647,19 @@
   "first_seen": "2026-12-31T14:37:31Z",
   "model_id": "sst-opencode-cli-rs-v0-1-0-preview-11",
   "source_id": "github_api"
+ },
+ {
+  "alias": "Z.ai: GLM 5.4 (TEE)",
+  "alias_key": "z-ai-glm-5-4-tee",
+  "first_seen": "2027-01-01T15:00:29Z",
+  "model_id": "z-ai-glm-5-4-20261202",
+  "source_id": "openrouter_models"
+ },
+ {
+  "alias": "z-ai/glm-5.4:tee",
+  "alias_key": "z-ai-glm-5-4-tee",
+  "first_seen": "2027-01-01T15:00:29Z",
+  "model_id": "z-ai-glm-5-4-20261202",
+  "source_id": "openrouter_models"
  }
 ]

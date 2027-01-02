@@ -2897,5 +2897,18 @@
   "status": "active",
   "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.11",
   "weight": 0.1
+ },
+ {
+  "claim": "sst/opencode released cli-rs-v0.1.0-preview.12",
+  "confidence": "Timing coincidence with a launch",
+  "detail": "{\"tag\": \"cli-rs-v0.1.0-preview.12\"}",
+  "id": "ev_51de756bcc4525a6",
+  "kind": "CIRCUMSTANTIAL_TIMING",
+  "model_id": "sst-opencode-cli-rs-v0-1-0-preview-12",
+  "observed_at": "2027-01-02T13:48:40Z",
+  "source_id": "github_api",
+  "status": "active",
+  "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.12",
+  "weight": 0.1
  }
 ]
